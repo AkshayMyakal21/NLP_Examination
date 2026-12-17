@@ -1,0 +1,247 @@
+{
+ "ablation": {
+  "full (rule router + reranker)": {
+   "recall@5": 0.653,
+   "mrr": 0.743,
+   "latency_ms": 1978.5,
+   "router_accuracy": 0.796
+  },
+  "no reranker": {
+   "recall@5": 0.59,
+   "mrr": 0.697,
+   "latency_ms": 30.7
+  },
+  "no router (hybrid + reranker)": {
+   "recall@5": 0.639,
+   "mrr": 0.786,
+   "latency_ms": 2149.3
+  },
+  "BERT router instead of rules": {
+   "recall@5": 0.669,
+   "mrr": 0.759,
+   "latency_ms": 2378.7,
+   "router_accuracy": 0.653
+  },
+  "bm25 without stemming": {
+   "recall@5": 0.464,
+   "mrr": 0.565,
+   "latency_ms": 1.4
+  },
+  "bm25 with Porter stemming": {
+   "recall@5": 0.494,
+   "mrr": 0.639,
+   "latency_ms": 1.7
+  }
+ },
+ "ablation_seconds": 338,
+ "index": [
+  {
+   "index": "flat",
+   "ef_search": null,
+   "index_build_s": 0.0,
+   "recall@5": 0.512,
+   "mrr": 0.66,
+   "latency_ms": 15.1
+  },
+  {
+   "index": "hnsw",
+   "ef_search": 16,
+   "index_build_s": 0.026,
+   "recall@5": 0.507,
+   "mrr": 0.643,
+   "latency_ms": 17.2
+  },
+  {
+   "index": "hnsw",
+   "ef_search": 64,
+   "index_build_s": 0.021,
+   "recall@5": 0.512,
+   "mrr": 0.66,
+   "latency_ms": 16.4
+  },
+  {
+   "index": "hnsw",
+   "ef_search": 256,
+   "index_build_s": 0.02,
+   "recall@5": 0.512,
+   "mrr": 0.66,
+   "latency_ms": 16.5
+  },
+  {
+   "ann_recall@10_vs_exact_ef16": 0.98,
+   "n_vectors": 1272,
+   "note": "with ~1.3k vectors exact search is already fast; HNSW pays off for 100k+ vectors"
+  }
+ ],
+ "index_seconds": 5,
+ "topk": [
+  {
+   "k": 1,
+   "recall@5": 0.211,
+   "mrr": 0.743,
+   "latency_ms": 1651.8,
+   "hit@k": 0.612,
+   "avg_context_tokens": 127
+  },
+  {
+   "k": 3,
+   "recall@5": 0.493,
+   "mrr": 0.743,
+   "latency_ms": 1271.4,
+   "hit@k": 0.816,
+   "avg_context_tokens": 394
+  },
+  {
+   "k": 5,
+   "recall@5": 0.653,
+   "mrr": 0.743,
+   "latency_ms": 1253.4,
+   "hit@k": 0.959,
+   "avg_context_tokens": 670
+  },
+  {
+   "k": 10,
+   "recall@5": 0.703,
+   "mrr": 0.743,
+   "latency_ms": 1173.8,
+   "hit@k": 0.98,
+   "avg_context_tokens": 1360
+  }
+ ],
+ "topk_seconds": 268,
+ "chunk": [
+  {
+   "chunk_words": 60,
+   "n_chunks": 2759,
+   "avg_chunk_words": 59.7,
+   "build_s": 77.7,
+   "bm25_recall@5": 0.433,
+   "bm25_mrr": 0.607,
+   "bm25_latency_ms": 1.9,
+   "dense_recall@5": 0.54,
+   "dense_mrr": 0.643,
+   "dense_latency_ms": 17.4,
+   "hybrid_recall@5": 0.634,
+   "hybrid_mrr": 0.752,
+   "hybrid_latency_ms": 803.5,
+   "adaptive_recall@5": 0.629,
+   "adaptive_mrr": 0.714,
+   "adaptive_latency_ms": 787.4
+  },
+  {
+   "chunk_words": 120,
+   "n_chunks": 1249,
+   "avg_chunk_words": 105.1,
+   "build_s": 55.3,
+   "bm25_recall@5": 0.464,
+   "bm25_mrr": 0.565,
+   "bm25_latency_ms": 1.0,
+   "dense_recall@5": 0.512,
+   "dense_mrr": 0.66,
+   "dense_latency_ms": 14.6,
+   "hybrid_recall@5": 0.639,
+   "hybrid_mrr": 0.786,
+   "hybrid_latency_ms": 1163.3,
+   "adaptive_recall@5": 0.653,
+   "adaptive_mrr": 0.743,
+   "adaptive_latency_ms": 1167.8
+  },
+  {
+   "chunk_words": 200,
+   "n_chunks": 651,
+   "avg_chunk_words": 172.4,
+   "build_s": 43.7,
+   "bm25_recall@5": 0.459,
+   "bm25_mrr": 0.564,
+   "bm25_latency_ms": 0.9,
+   "dense_recall@5": 0.528,
+   "dense_mrr": 0.609,
+   "dense_latency_ms": 15.5,
+   "hybrid_recall@5": 0.638,
+   "hybrid_mrr": 0.756,
+   "hybrid_latency_ms": 1983.4,
+   "adaptive_recall@5": 0.617,
+   "adaptive_mrr": 0.719,
+   "adaptive_latency_ms": 1872.2
+  },
+  {
+   "chunk_words": 300,
+   "n_chunks": 423,
+   "avg_chunk_words": 247.2,
+   "build_s": 38.0,
+   "bm25_recall@5": 0.444,
+   "bm25_mrr": 0.567,
+   "bm25_latency_ms": 0.6,
+   "dense_recall@5": 0.493,
+   "dense_mrr": 0.596,
+   "dense_latency_ms": 17.8,
+   "hybrid_recall@5": 0.63,
+   "hybrid_mrr": 0.738,
+   "hybrid_latency_ms": 4227.2,
+   "adaptive_recall@5": 0.63,
+   "adaptive_mrr": 0.702,
+   "adaptive_latency_ms": 3650.3
+  }
+ ],
+ "chunk_seconds": 986,
+ "embedding": [
+  {
+   "model": "sentence-transformers/all-MiniLM-L6-v2",
+   "dims": 384,
+   "build_s": 78.6,
+   "index_mb": 1.92,
+   "dense_recall@5": 0.512,
+   "dense_mrr": 0.66,
+   "dense_latency_ms": 22.8,
+   "hybrid_recall@5": 0.537,
+   "hybrid_mrr": 0.699,
+   "hybrid_latency_ms": 22.6
+  },
+  {
+   "model": "BAAI/bge-small-en-v1.5",
+   "dims": 384,
+   "build_s": 141.8,
+   "index_mb": 1.92,
+   "dense_recall@5": 0.631,
+   "dense_mrr": 0.807,
+   "dense_latency_ms": 46.5,
+   "hybrid_recall@5": 0.575,
+   "hybrid_mrr": 0.739,
+   "hybrid_latency_ms": 45.9
+  },
+  {
+   "model": "sentence-transformers/all-mpnet-base-v2",
+   "dims": 768,
+   "build_s": 328.2,
+   "index_mb": 3.84,
+   "dense_recall@5": 0.605,
+   "dense_mrr": 0.761,
+   "dense_latency_ms": 71.7,
+   "hybrid_recall@5": 0.56,
+   "hybrid_mrr": 0.764,
+   "hybrid_latency_ms": 68.4
+  }
+ ],
+ "embedding_seconds": 567,
+ "lexical": {
+  "bm25 plain": {
+   "recall@5": 0.464,
+   "mrr": 0.565,
+   "latency_ms": 0.9,
+   "build_s": 0.1
+  },
+  "bm25 + Porter stemming": {
+   "recall@5": 0.494,
+   "mrr": 0.639,
+   "latency_ms": 0.7,
+   "build_s": 1.5
+  },
+  "bm25 + spaCy lemmatisation": {
+   "recall@5": 0.568,
+   "mrr": 0.668,
+   "latency_ms": 3.9,
+   "build_s": 12.2
+  }
+ },
+ "lexical_seconds": 20
+}

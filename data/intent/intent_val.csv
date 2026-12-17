@@ -1,0 +1,68 @@
+text,label,max_jaccard_to_eval
+In which year did the EC decide on Splunk?,temporal,0.31
+Which filing uses the words 'Statement of Objections' together with VMware?,exact,0.24
+What is the integration plan of Careem?,unanswerable,0.33
+Which merger has reference IP/23/2705?,exact,0.31
+What was the court ruling in the United States after the Microsoft deal?,unanswerable,0.24
+How many employees does Ansys have?,unanswerable,0.08
+"Did the buyer of Cerner have any other deal reviewed by Brussels, and with what outcome?",multi_hop,0.27
+Was the Viasat/Inmarsat deal worth $69 billion or $20 billion?,contradiction,0.54
+In which year did the competition regulator decide on Arm?,temporal,0.29
+Is the price of Slack $69 billion or $35 billion?,contradiction,0.27
+What is the share price of MGM?,unanswerable,0.33
+Which company owns Cerner now?,relationship,0.22
+What did the watchdog think about the Inmarsat acquisition?,semantic,0.36
+What was the headquarters address after the Microsoft deal?,unanswerable,0.29
+What did the US Department of Justice say about Anthropic?,unanswerable,0.31
+What did the watchdog think about the Three acquisition?,semantic,0.36
+What harm did regulators expect from the Synopsys deal?,semantic,0.2
+Who sold LinkedIn and to whom?,relationship,0.12
+How much more did Adobe pay for Figma than for its other acquisition?,multi_hop,0.41
+What is the competition story behind Viasat and Inmarsat?,semantic,0.2
+Documents mentioning Vodafone and interim order,exact,0.11
+What was the lawyers who advised after the NVIDIA deal?,unanswerable,0.27
+Is the price of Juniper £1.5 million or €1.56 billion?,contradiction,0.4
+What happened after October 2019 in the Microsoft case?,temporal,0.38
+"For the deal that the EU cleared in 2020, what did the other regulator decide?",multi_hop,0.35
+Who is the CEO of PPD?,unanswerable,0.44
+One document says the deal was cleared and another says blocked - which is right for Mistral?,contradiction,0.19
+Which acquirer is linked to Kustomer?,relationship,0.2
+List all targets of Viasat in the collection.,relationship,0.18
+"Did the buyer of eTraveli have any other deal reviewed by Brussels, and with what outcome?",multi_hop,0.27
+Was the Anthropic approval conditional or unconditional?,contradiction,0.21
+Who acquired Figma?,relationship,0.5
+Which companies are connected to Qualcomm through acquisitions?,relationship,0.25
+Is the price of Juniper $20 billion or £1.5 million?,contradiction,0.31
+Find every document containing 'undertakings in lieu'.,exact,0.18
+What were the exact terms of the confidential settlement between Salesforce and Slack?,unanswerable,0.17
+Did the European Commission find concerns about LinkedIn or not?,contradiction,0.33
+What is case ME 7101/24 about?,exact,0.14
+Which documents mention the remedies?,exact,0.5
+Tell me next year's revenue for Meta.,unanswerable,0.12
+What changed between April and October 2023 in the HashiCorp case?,temporal,0.53
+What were the exact terms of the confidential settlement between Vodafone and Three?,unanswerable,0.17
+Which company owns Tower Semiconductor now?,relationship,0.2
+Is the price of Figma $69 billion or £50.5 million?,contradiction,0.31
+Which filing uses the words 'Article 22 referral' together with Splunk?,exact,0.17
+The company whose deal was cleared after phase 2 in 2019 - what did Brussels decide about it?,multi_hop,0.4
+What is Microsoft's share price today?,unanswerable,0.31
+What will the CMA decide next year about NVIDIA?,unanswerable,0.33
+Who is the buyer of VMware?,relationship,0.44
+When was the deal between Alphabet and Anthropic abandoned?,temporal,0.19
+What problems did the authority see in the market after the deal?,semantic,0.27
+What is China's SAMR decision?,unanswerable,0.36
+Which companies has Uber bought?,relationship,0.23
+Were there conflicting decisions on Oracle and Cerner?,contradiction,0.1
+How much more did Amazon pay for iRobot than for its other acquisition?,multi_hop,0.41
+How could the iRobot purchase hurt customers?,semantic,0.16
+"After the European Commission ordered a sale, what happened to the buyer's other acquisitions?",multi_hop,0.32
+Explain the competition problem with Uber taking over Careem.,semantic,0.12
+How many employees does Kustomer have?,unanswerable,0.11
+"Which regulator blocked the deal involving the maker of Photoshop, and was it later changed?",multi_hop,0.43
+Which firms did Synopsys acquire or partner with?,relationship,0.2
+Summarise the reasoning behind the decision on Anthropic.,semantic,0.13
+What was next year's revenue after the Thermo Fisher deal?,unanswerable,0.31
+What did the watchdog think about the LinkedIn acquisition?,semantic,0.36
+Which firms did Microsoft acquire or partner with?,relationship,0.27
+Was Xilinx still under review in 2025?,temporal,0.07
+Search for 'Meta Kustomer' exactly.,exact,0.14

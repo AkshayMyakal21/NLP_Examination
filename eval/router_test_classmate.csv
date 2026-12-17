@@ -1,0 +1,29 @@
+text,label,author
+What does ABK stand for in the Microsoft and Activision Blizzard case?,exact,friend
+What was the EU case number for the NVIDIA and Arm acquisition?,exact,friend
+What percentage of VMware's shares did Broadcom plan to acquire?,exact,friend
+What was the name of the UK regulator's investigation into the Amazon and iRobot deal?,exact,friend
+Why were regulators concerned about Microsoft buying Activision Blizzard?,semantic,friend
+What was the main competition concern behind the Adobe and Figma merger?,semantic,friend
+Why did the CMA investigate Google's acquisition of Fitbit?,semantic,friend
+"In simple terms, why did regulators worry about NVIDIA buying Arm?",semantic,friend
+When did the European Commission approve Microsoft's acquisition of Nuance?,temporal,friend
+How long did the EU investigation into the Broadcom and VMware deal take?,temporal,friend
+What changed between the CMA's initial decision and its final decision on Microsoft and Activision Blizzard?,temporal,friend
+When did Amazon and iRobot announce that they were abandoning their acquisition plans?,temporal,friend
+Which company was Microsoft trying to acquire when it faced opposition from the CMA?,relationship,friend
+Which regulator reviewed the proposed NVIDIA and Arm acquisition in the UK?,relationship,friend
+Who was the buyer and who was the target in the HPE and Juniper Networks deal?,relationship,friend
+Which companies were involved in the Facebook and Giphy acquisition?,relationship,friend
+The company that acquired Mellanox: what happened when it later tried to buy Arm?,multi_hop,friend
+Microsoft acquired Nuance: which regulator reviewed the deal and what was its decision?,multi_hop,friend
+The company behind the Fitbit acquisition: what other major tech acquisition did it face regulatory scrutiny over?,multi_hop,friend
+Broadcom wanted to buy VMware: which regulator examined the deal and what remedies were involved?,multi_hop,friend
+"Did the CMA initially block Microsoft's Activision deal outright, or did it later approve a restructured version?",contradiction,friend
+"Was the NVIDIA and Arm acquisition cleared by the European Commission, or did the deal fall apart following regulatory concerns?",contradiction,friend
+"Did the CMA accept Google's proposed remedies in the Fitbit case, or did it consider them insufficient?",contradiction,friend
+"Was the Amazon and iRobot acquisition completed, or did the companies eventually abandon it?",contradiction,friend
+What is Microsoft's current share price after the Activision Blizzard acquisition?,unanswerable,friend
+How much does the CEO of NVIDIA earn per year?,unanswerable,friend
+Which company will Amazon acquire next year?,unanswerable,friend
+What did the US Federal Trade Commission decide about a completely unrelated pharmaceutical merger?,unanswerable,friend

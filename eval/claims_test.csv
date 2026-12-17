@@ -1,0 +1,31 @@
+claim_id,claim,label,fact_id
+T01,The CMA referred Microsoft's acquisition of Activision Blizzard for an in-depth phase 2 investigation.,SUPPORTED,F003
+T02,The European Commission opened an in-depth investigation into Broadcom's proposed acquisition of VMware.,SUPPORTED,F012
+T03,The CMA cleared AMD's anticipated acquisition of Xilinx.,SUPPORTED,F061
+T04,The European Commission cleared NVIDIA's acquisition of Mellanox.,SUPPORTED,F066
+T05,The CMA investigated Amazon's partnership with Anthropic.,SUPPORTED,F069
+T06,The European Commission approved Meta's acquisition of Kustomer subject to commitments.,SUPPORTED,F049
+T07,The CMA cleared Facebook's acquisition of Kustomer.,SUPPORTED,F048
+T08,The European Commission cleared HPE's acquisition of Juniper Networks.,SUPPORTED,F064
+T09,The European Commission sent Adobe a Statement of Objections about its proposed acquisition of Figma.,SUPPORTED,F029
+T10,NVIDIA's acquisition of Arm was referred to a phase 2 investigation by the Secretary of State.,SUPPORTED,F023
+T11,The CMA cleared Microsoft's acquisition of Activision Blizzard at the end of its phase 1 review.,REFUTED,F003
+T12,The European Commission approved Broadcom's acquisition of VMware without any conditions.,REFUTED,F014
+T13,The CMA referred AMD's acquisition of Xilinx for an in-depth phase 2 investigation.,REFUTED,F061
+T14,Microsoft agreed to pay USD 19.7 billion for Activision Blizzard.,REFUTED,F007
+T15,The European Commission blocked Google's acquisition of Fitbit.,REFUTED,F046
+T16,The CMA fined Facebook £5 million for breaching an initial enforcement order.,REFUTED,F056
+T17,NVIDIA's deal to buy Arm was worth $10 billion.,REFUTED,F020
+T18,The CMA allowed Meta to keep Giphy.,REFUTED,F054
+T19,Adobe agreed to pay $40 billion for Figma.,REFUTED,F031
+T20,The European Commission prohibited HPE's acquisition of Juniper Networks.,REFUTED,F064
+T21,The US Department of Justice cleared HPE's acquisition of Juniper Networks.,NOT_ENOUGH_INFO,
+T22,Microsoft paid a break-up fee to Activision Blizzard.,NOT_ENOUGH_INFO,
+T23,VMware customers appealed the CMA's Broadcom decision.,NOT_ENOUGH_INFO,
+T24,The European Commission fined Amazon over the iRobot deal.,NOT_ENOUGH_INFO,
+T25,The Brazilian competition authority approved AMD's acquisition of Xilinx.,NOT_ENOUGH_INFO,
+T26,Figma's employees opposed the acquisition by Adobe.,NOT_ENOUGH_INFO,
+T27,OpenAI moved its headquarters to London after the CMA review.,NOT_ENOUGH_INFO,
+T28,Fitbit's founders left Google after the acquisition was completed.,NOT_ENOUGH_INFO,
+T29,Mellanox was the largest acquisition in NVIDIA's history.,NOT_ENOUGH_INFO,
+T30,Kustomer was later sold by Meta to another company.,NOT_ENOUGH_INFO,

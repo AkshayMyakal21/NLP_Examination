@@ -1,0 +1,1126 @@
+{
+ "n": 60,
+ "seconds_total": 433.7,
+ "methods": {
+  "lexical_only": {
+   "accuracy": 0.5,
+   "macro_f1": 0.394
+  },
+  "nli_all_sentences": {
+   "accuracy": 0.583,
+   "macro_f1": 0.528
+  },
+  "full_verifier": {
+   "accuracy": 0.883,
+   "macro_f1": 0.883
+  }
+ },
+ "threshold_sweep": [
+  {
+   "threshold": 0.3,
+   "accuracy": 0.9,
+   "macro_f1": 0.9
+  },
+  {
+   "threshold": 0.5,
+   "accuracy": 0.9,
+   "macro_f1": 0.9
+  },
+  {
+   "threshold": 0.7,
+   "accuracy": 0.917,
+   "macro_f1": 0.917
+  },
+  {
+   "threshold": 0.9,
+   "accuracy": 0.9,
+   "macro_f1": 0.901
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "C01",
+   "claim": "The European Commission opened an in-depth investigation into Microsoft's acquisition of Activision Blizzard.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.993,
+   "contradiction": 0.001,
+   "evidence": {
+    "sentence": "The European Commission has opened an in-depth investigation to assess the proposed acquisition of Activision Blizzard by Microsoft under the EU Merger Regulation. The Commission is concerned that the proposed acquisition may reduce competition in the markets for the distribution of console and personal computers ('PCs') video games and for PC operating systems.",
+    "doc_id": "D01_EC_IP-22-6578",
+    "source": "European Commission",
+    "date": "2022-11-08"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C02",
+   "claim": "The CMA blocked Microsoft's proposed purchase of Activision in April 2023.",
+   "gold": "SUPPORTED",
+   "pred": "REFUTED",
+   "entailment": 0.716,
+   "contradiction": 0.996,
+   "evidence": {
+    "sentence": "CMA narrows scope of concerns in Microsoft - Activision review The CMA has today issued updated provisional findings in its assessment of Microsoft's proposed acquisition of Activision. New evidence provisionally alleviates concerns in relation to supply of gaming consoles in the UK Previously stated provisional view that deal raises concerns in cloud gaming unaffected Investigation continues, with final report still due by 26 April 2023",
+    "doc_id": "D01_CMA_NEWS_cma-narrows-scope-of-concerns-in-microso",
+    "source": "UK CMA",
+    "date": "2023-03-24"
+   },
+   "reasons": [
+    "entailment 0.72, contradiction 1.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C03",
+   "claim": "The European Commission approved the Activision Blizzard acquisition subject to commitments offered by Microsoft.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.993,
+   "contradiction": 0.006,
+   "evidence": {
+    "sentence": "Mergers: Commission clears acquisition of Activision Blizzard by Microsoft, subject to conditions The European Commission has approved, under the EU Merger Regulation, the proposed acquisition of Activision Blizzard ('Activision') by Microsoft. The approval is conditional on full compliance with the commitments offered by Microsoft, which fully address the competition concerns identified by the Commission and represent a significant improvement for cloud gaming as compared to the current situation .",
+    "doc_id": "D01_EC_MEX-23-2784",
+    "source": "European Commission",
+    "date": "2023-05-16"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.01"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C04",
+   "claim": "The CMA cleared Broadcom's purchase of VMware after an in-depth Phase 2 investigation.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.995,
+   "contradiction": 0.01,
+   "evidence": {
+    "sentence": "CMA clears Broadcom's deal to buy VMware The CMA has cleared Broadcom's $69 billion purchase of VMware following an in-depth Phase 2 investigation.",
+    "doc_id": "D02_CMA_NEWS_cma-clears-broadcom-s-deal-to-buy-vmware",
+    "source": "UK CMA",
+    "date": "2023-08-21"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.01"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C05",
+   "claim": "The European Commission sent Broadcom a Statement of Objections about the VMware acquisition.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.995,
+   "contradiction": 0.001,
+   "evidence": {
+    "sentence": "Mergers: Commission sends Broadcom Statement of Objections over proposed acquisition of VMware The European Commission has informed Broadcom of its preliminary view that its proposed acquisition of VMware may restrict competition in the market for certain hardware components which interoperate with VMware's virtualisation software.",
+    "doc_id": "D02_EC_MEX-23-2222",
+    "source": "European Commission",
+    "date": "2023-04-13"
+   },
+   "reasons": [
+    "entailment 1.00, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C06",
+   "claim": "NVIDIA abandoned its proposed acquisition of Arm.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.996,
+   "contradiction": 0.074,
+   "evidence": {
+    "sentence": "NVIDIA abandons takeover of Arm during CMA investigation NVIDIA has abandoned its proposed deal with Arm during the CMA's in-depth investigation, following its initial finding that the merger could lead to a substantial lessening of competition.",
+    "doc_id": "D03_CMA_NEWS_nvidia-abandons-takeover-of-arm-during-c",
+    "source": "UK CMA",
+    "date": "2022-02-08"
+   },
+   "reasons": [
+    "entailment 1.00, contradiction 0.07"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C07",
+   "claim": "Adobe and Figma decided to terminate their merger agreement.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.927,
+   "contradiction": 0.005,
+   "evidence": {
+    "sentence": "Statement by Executive Vice-President Vestager on announcement by Adobe to abandon the acquisition of Figma The Commission took note of Adobe's and Figma's decision to terminate their agreement according to which Adobe intended to acquire sole control over Figma.",
+    "doc_id": "D04_EC_MEX-23-6746",
+    "source": "European Commission",
+    "date": "2023-12-19"
+   },
+   "reasons": [
+    "entailment 0.93, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C08",
+   "claim": "The CMA cleared Amazon's acquisition of iRobot.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.988,
+   "contradiction": 0.775,
+   "evidence": {
+    "sentence": "Amazon / iRobot merger inquiry Statutory timetable 16 June 2023 Decision announced 18 April 2023 Launch of merger inquiry 6 April 2023 - 03 May 2023 Invitation to comment Phase 1 CMA Clearance decision 16 June 2023: The CMA has cleared the anticipated acquisition by Amazon.com, Inc of iRobot Corporation.",
+    "doc_id": "D05_CMA_CASE_amazon-slash-irobot-merger-inquiry",
+    "source": "UK CMA",
+    "date": "2023-04-06"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.78"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C09",
+   "claim": "The European Commission approved Microsoft's acquisition of Nuance without conditions.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.989,
+   "contradiction": 0.0,
+   "evidence": {
+    "sentence": "Mergers: Commission approves acquisition of Nuance by Microsoft The European Commission has approved unconditionally, under the EU Merger Regulation, the proposed acquisition of Nuance Communications, Inc. ('Nuance') by Microsoft Corporation ('Microsoft').",
+    "doc_id": "D06_EC_MEX-21-7083",
+    "source": "European Commission",
+    "date": "2021-12-22"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C10",
+   "claim": "The approval of Google's acquisition of Fitbit was conditional on commitments.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.989,
+   "contradiction": 0.001,
+   "evidence": {
+    "sentence": "The approval is conditional on full compliance with a commitments package offered by Google. Executive Vice-President Margrethe Vestager , in charge of competition policy, said: \"We can approve the proposed acquisition of Fitbit by Google because the commitments will ensure that the market for wearables and the nascent digital health space will remain open and competitive.",
+    "doc_id": "D07_EC_IP-20-2484",
+    "source": "European Commission",
+    "date": "2020-12-17"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C11",
+   "claim": "The CMA required Facebook to sell Giphy.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.996,
+   "contradiction": 0.001,
+   "evidence": {
+    "sentence": "CMA directs Facebook to sell Giphy The CMA requires Facebook (which has recently renamed itself 'Meta') to sell Giphy, after finding that the deal could harm social media users and UK advertisers.",
+    "doc_id": "D09_CMA_NEWS_cma-directs-facebook-to-sell-giphy",
+    "source": "UK CMA",
+    "date": "2021-11-30"
+   },
+   "reasons": [
+    "entailment 1.00, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C12",
+   "claim": "Giphy was sold to Shutterstock.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.996,
+   "contradiction": 0.008,
+   "evidence": {
+    "sentence": "On 23 June 2023, Meta completed Giphy's sale to Shutterstock, Inc.",
+    "doc_id": "D09_CMA_PDF_Meta_GIPHY_case_closure_summary",
+    "source": "UK CMA",
+    "date": "2023-06-23"
+   },
+   "reasons": [
+    "entailment 1.00, contradiction 0.01"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C13",
+   "claim": "The CMA imposed a penalty of \u00a31.5 million on Meta.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.993,
+   "contradiction": 0.001,
+   "evidence": {
+    "sentence": "On 4 February 2022, the Competition and Markets Authority (the CMA) gave notice to Meta Platforms, Inc., Tabby Acquisition Sub Inc. and Facebook UK Limited (together, Meta) that it has imposed a penalty of \u00a31.5 million.",
+    "doc_id": "D09_CMA_PDF_Meta_Penalty_Decision_Non_confidential_S",
+    "source": "UK CMA",
+    "date": "2022-02-04"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C14",
+   "claim": "The CMA decided that Amazon's partnership with Anthropic does not qualify for investigation.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.995,
+   "contradiction": 0.987,
+   "evidence": {
+    "sentence": "Amazon / Anthropic partnership merger inquiry Statutory timetable 27 September 2024 Decision announced 8 August 2024 Launch of merger inquiry 24 April 2024 to 9 May 2024 Invitation to comment Phase 1 Found not to qualify decision 27 September 2024: The CMA has decided that Amazon's partnership with Anthropic does not qualify for investigation under the merger provisions of the Enterprise Act 2002.",
+    "doc_id": "D14_CMA_CASE_amazon-slash-anthropic-partnership-merge",
+    "source": "UK CMA",
+    "date": "2024-04-24"
+   },
+   "reasons": [
+    "entailment 1.00, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C15",
+   "claim": "The CMA cleared Microsoft's hiring of former Inflection employees.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.995,
+   "contradiction": 0.983,
+   "evidence": {
+    "sentence": "Microsoft / Inflection inquiry Statutory timetable 4 September 2024 Decision announced 16 July 2024 Launch of new merger inquiry 24 April 2024 to 9 May 2024 Invitation to comment Phase 1 CMA clearance decision 4 September 2024: The CMA has cleared Microsoft's hiring of certain former employees of Inflection and its entry into associated arrangements with Inflection.",
+    "doc_id": "D13_CMA_CASE_microsoft-slash-inflection-ai-inquiry",
+    "source": "UK CMA",
+    "date": "2024-04-24"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.98"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C16",
+   "claim": "The Broadcom and VMware deal is valued at $69 billion.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.995,
+   "contradiction": 0.001,
+   "evidence": {
+    "sentence": "The Broadcom / VMware deal is valued at $69 billion, consisting of $61 billion of equity and the assumption of $8 billion of debt (based on the closing price of Broadcom's common stock on 25 May 2022), making it the largest acquisition to be investigated by the CMA.",
+    "doc_id": "D02_CMA_NEWS_cma-clears-broadcom-s-deal-to-buy-vmware",
+    "source": "UK CMA",
+    "date": "2023-08-21"
+   },
+   "reasons": [
+    "entailment 1.00, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C17",
+   "claim": "Amazon agreed to acquire iRobot for $1.7 billion.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.995,
+   "contradiction": 0.0,
+   "evidence": {
+    "sentence": "Amazon.com, Inc (Amazon) agreed to acquire iRobot Corporation (iRobot) for $1.7 billion on 4 August 2022 (the Merger).",
+    "doc_id": "D05_CMA_PDF_Summary_of_phase_1_decision_",
+    "source": "UK CMA",
+    "date": "2022-08-04"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C18",
+   "claim": "The European Commission cleared the acquisition of Xilinx by AMD.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.995,
+   "contradiction": 0.206,
+   "evidence": {
+    "sentence": "Mergers: Commission clears acquisition of Xilinx by AMD The European Commission has approved, under the EU Merger Regulation, the proposed acquisition of Xilinx, Inc. by Advanced Micro Devices, Inc., both of the US.",
+    "doc_id": "D10_EC_MEX-21-3383",
+    "source": "European Commission",
+    "date": "2021-07-01"
+   },
+   "reasons": [
+    "entailment 1.00, contradiction 0.21"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C19",
+   "claim": "The European Commission waived the commitments made by Meta for its acquisition of Kustomer.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.996,
+   "contradiction": 0.731,
+   "evidence": {
+    "sentence": "Commission waives commitments made by Meta to obtain clearance of its acquisition of Kustomer The European Commission has waived, under the EU Merger Regulation, the commitments made by Meta to obtain clearance of its acquisition of Kustomer.",
+    "doc_id": "D08_EC_MEX-23-5726",
+    "source": "European Commission",
+    "date": "2023-11-13"
+   },
+   "reasons": [
+    "entailment 1.00, contradiction 0.73"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C20",
+   "claim": "The CMA referred Adobe's acquisition of Figma for an in-depth investigation.",
+   "gold": "SUPPORTED",
+   "pred": "SUPPORTED",
+   "entailment": 0.996,
+   "contradiction": 0.965,
+   "evidence": {
+    "sentence": "Reference decision 13 July 2023: The CMA has referred the anticipated acquisition by Adobe Inc. of Figma, Inc. for an in-depth investigation, on the basis that, on the information currently available to it, it is or may be the case that this merger may be expected to result in a substantial lessening of competition within a market or markets in the United Kingdom.",
+    "doc_id": "D04_CMA_CASE_adobe-slash-figma-merger-inquiry",
+    "source": "UK CMA",
+    "date": "2023-12-19"
+   },
+   "reasons": [
+    "entailment 1.00, contradiction 0.97"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C21",
+   "claim": "The CMA cleared Microsoft's original acquisition of Activision in April 2023.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.146,
+   "contradiction": 0.983,
+   "evidence": {
+    "sentence": "CMA narrows scope of concerns in Microsoft - Activision review The CMA has today issued updated provisional findings in its assessment of Microsoft's proposed acquisition of Activision. New evidence provisionally alleviates concerns in relation to supply of gaming consoles in the UK Previously stated provisional view that deal raises concerns in cloud gaming unaffected Investigation continues, with final report still due by 26 April 2023",
+    "doc_id": "D01_CMA_NEWS_cma-narrows-scope-of-concerns-in-microso",
+    "source": "UK CMA",
+    "date": "2023-03-24"
+   },
+   "reasons": [
+    "entailment 0.15, contradiction 0.98"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C22",
+   "claim": "The European Commission approved the Activision Blizzard acquisition unconditionally.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.004,
+   "contradiction": 0.977,
+   "evidence": {
+    "sentence": "The European Commission has approved, under the EU Merger Regulation, the proposed acquisition of Activision Blizzard ('Activision') by Microsoft. The approval is conditional on full compliance with the commitments offered by Microsoft.",
+    "doc_id": "D01_EC_IP-23-2705",
+    "source": "European Commission",
+    "date": "2023-05-15"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.98"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C23",
+   "claim": "The CMA blocked Broadcom's purchase of VMware.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.001,
+   "contradiction": 0.998,
+   "evidence": {
+    "sentence": "CMA clears Broadcom's deal to buy VMware The CMA has cleared Broadcom's $69 billion purchase of VMware following an in-depth Phase 2 investigation.",
+    "doc_id": "D02_CMA_NEWS_cma-clears-broadcom-s-deal-to-buy-vmware",
+    "source": "UK CMA",
+    "date": "2023-08-21"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 1.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C24",
+   "claim": "NVIDIA completed its acquisition of Arm.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.05,
+   "contradiction": 0.938,
+   "evidence": {
+    "sentence": "Through its acquisition of Mellanox, approved by the Commission in December 2019 and completed in April 2020, NVIDIA also supplies network interconnect products and solutions. Arm, headquartered in the UK, is owned and controlled by SoftBank Group Corp., a Japanese multinational holding company which owns stakes in many technology, energy and financial companies and runs Vision Fund, the world's largest technology-focused venture capital fund.",
+    "doc_id": "D03_EC_IP-21-5624",
+    "source": "European Commission",
+    "date": "2021-10-27"
+   },
+   "reasons": [
+    "entailment 0.05, contradiction 0.94"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C25",
+   "claim": "The European Commission cleared Adobe's acquisition of Figma.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.003,
+   "contradiction": 0.992,
+   "evidence": {
+    "sentence": "Commission sends Adobe Statement of Objections over proposed acquisition of Figma The European Commission has informed Adobe of its preliminary view that its proposed acquisition of Figma may reduce competition in the global markets for the supply of interactive product design software and of other creative design software. On 7 August 2023 , the Commission opened an in-depth investigation to assess Adobe's proposed acquisition of Figma and whether the transaction may affect competition in the global markets for the supply of interactive product design software, for vector editing software and for raster editing software.",
+    "doc_id": "D04_EC_MEX-23-5905",
+    "source": "European Commission",
+    "date": "2023-11-20"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C26",
+   "claim": "The CMA blocked Amazon's acquisition of iRobot.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.007,
+   "contradiction": 0.997,
+   "evidence": {
+    "sentence": "Page 1 of 1 Anticipated acquisition by Amazon.com, Inc of iRobot Corporation 18 April 2023 NOTICE UNDER SECTION 96(2A) OF THE ENTERPRISE ACT 2002 (THE ACT) PUBLISHED PURSUANT TO SECTION 107(1)(I) OF THE ACT The Competition and Markets Authority (CMA) hereby gives notice pursuant to section 96(2A) of the Act that the merger notice provided by Amazon.com, Inc (Amazon) and iRobot Corporation (iRobot) in relation to the anticipated acquisition by Amazon of iRobot (the Merger) meets the requirements of section 96(2) of the Act.",
+    "doc_id": "D05_CMA_PDF_Notice_commencement_initial_period_web_v",
+    "source": "UK CMA",
+    "date": "2023-04-18"
+   },
+   "reasons": [
+    "entailment 0.01, contradiction 1.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C27",
+   "claim": "The European Commission prohibited Microsoft's acquisition of Nuance.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.0,
+   "contradiction": 0.998,
+   "evidence": {
+    "sentence": "Mergers: Commission approves acquisition of Nuance by Microsoft The European Commission has approved unconditionally, under the EU Merger Regulation, the proposed acquisition of Nuance Communications, Inc. ('Nuance') by Microsoft Corporation ('Microsoft').",
+    "doc_id": "D06_EC_MEX-21-7083",
+    "source": "European Commission",
+    "date": "2021-12-22"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 1.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C28",
+   "claim": "Google's acquisition of Fitbit was approved without any commitments.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.0,
+   "contradiction": 0.999,
+   "evidence": {
+    "sentence": "The approval is conditional on full compliance with a commitments package offered by Google. Executive Vice-President Margrethe Vestager , in charge of competition policy, said: \"We can approve the proposed acquisition of Fitbit by Google because the commitments will ensure that the market for wearables and the nascent digital health space will remain open and competitive.",
+    "doc_id": "D07_EC_IP-20-2484",
+    "source": "European Commission",
+    "date": "2020-12-17"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 1.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C29",
+   "claim": "The CMA allowed Facebook to keep Giphy.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.0,
+   "contradiction": 0.999,
+   "evidence": {
+    "sentence": "On 9 June 2020, the CMA imposed an initial enforcement order (IEO) on both companies, which prevents Facebook and Giphy from further integrating their businesses while the CMA's investigation is ongoing.",
+    "doc_id": "D09_CMA_NEWS_cma-welcomes-court-judgment-in-facebook-",
+    "source": "UK CMA",
+    "date": "2021-05-13"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 1.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C30",
+   "claim": "Giphy was sold to Getty Images.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.002,
+   "contradiction": 0.88,
+   "evidence": {
+    "sentence": "This allowed companies - including customers such as Dunkin' Donuts and Pepsi - to promote their brands through visual images and GIFs. The CMA found that, prior to the deal, Giphy was considering expanding its advertising services to other countries, including the UK.",
+    "doc_id": "D09_CMA_NEWS_facebook-s-takeover-of-giphy-raises-comp",
+    "source": "UK CMA",
+    "date": "2021-08-12"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.88"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C31",
+   "claim": "The CMA imposed a penalty of \u00a315 million on Meta on 4 February 2022.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.002,
+   "contradiction": 0.993,
+   "evidence": {
+    "sentence": "On 4 February 2022, the Competition and Markets Authority (the CMA) gave notice to Meta Platforms, Inc., Tabby Acquisition Sub Inc. and Facebook UK Limited (together, Meta) that it has imposed a penalty of \u00a31.5 million.",
+    "doc_id": "D09_CMA_PDF_Meta_Penalty_Decision_Non_confidential_S",
+    "source": "UK CMA",
+    "date": "2022-02-04"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C32",
+   "claim": "The CMA opened a full phase 2 investigation into Amazon's partnership with Anthropic.",
+   "gold": "REFUTED",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.002,
+   "contradiction": 0.018,
+   "evidence": {
+    "sentence": "Amazon / Anthropic partnership merger inquiry Statutory timetable 27 September 2024 Decision announced 8 August 2024 Launch of merger inquiry 24 April 2024 to 9 May 2024 Invitation to comment Phase 1 Found not to qualify decision 27 September 2024: The CMA has decided that Amazon's partnership with Anthropic does not qualify for investigation under the merger provisions of the Enterprise Act 2002. Full text decision (PDF, 154KB) (17.10.24) Full text decision (PDF, 154KB) (17.10.24) Summary of phase 1 decision (PDF, 113KB) (27.9.24) Summary of phase 1 decision (PDF, 113KB) (27.9.24) Launch of merger inquiry 8 August 2024: The CMA announced the launch of its merger inquiry by notice to the parties.",
+    "doc_id": "D14_CMA_CASE_amazon-slash-anthropic-partnership-merge",
+    "source": "UK CMA",
+    "date": "2024-04-24"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.02"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C33",
+   "claim": "The Broadcom and VMware deal is valued at $95 billion.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.001,
+   "contradiction": 0.997,
+   "evidence": {
+    "sentence": "The Broadcom / VMware deal is valued at $69 billion, consisting of $61 billion of equity and the assumption of $8 billion of debt (based on the closing price of Broadcom's common stock on 25 May 2022), making it the largest acquisition to be investigated by the CMA.",
+    "doc_id": "D02_CMA_NEWS_cma-clears-broadcom-s-deal-to-buy-vmware",
+    "source": "UK CMA",
+    "date": "2023-08-21"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 1.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C34",
+   "claim": "Amazon agreed to acquire iRobot for $3 billion.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.003,
+   "contradiction": 0.991,
+   "evidence": {
+    "sentence": "Amazon.com, Inc (Amazon) agreed to acquire iRobot Corporation (iRobot) for $1.7 billion on 4 August 2022 (the Merger).",
+    "doc_id": "D05_CMA_PDF_Summary_of_phase_1_decision_",
+    "source": "UK CMA",
+    "date": "2022-08-04"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C35",
+   "claim": "The CMA blocked Microsoft's acquisition of Nuance.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.003,
+   "contradiction": 0.994,
+   "evidence": {
+    "sentence": "Microsoft Corporation / Nuance Communications, Inc. merger inquiry Statutory timetable 2 March 2022 Phase 1 decision announced 12 January 2022 Launch of merger inquiry 13 December 2021 to 10 January 2022 Invitation to comment Phase 1 CMA clearance decision 2 March 2022: The CMA has cleared the anticipated acquisition by Microsoft Corporate of Nuance Communications, Inc.",
+    "doc_id": "D06_CMA_CASE_microsoft-corporation-slash-nuance-commu",
+    "source": "UK CMA",
+    "date": "2022-03-02"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C36",
+   "claim": "The European Commission opened its Activision investigation in 2021.",
+   "gold": "REFUTED",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.0,
+   "contradiction": 0.024,
+   "evidence": {
+    "sentence": "Mergers: Commission opens in-depth investigation into the proposed acquisition of Activision Blizzard by Microsoft The European Commission has opened an in-depth investigation to assess the proposed acquisition of Activision Blizzard by Microsoft under the EU Merger Regulation. The Commission is concerned that the proposed acquisition may reduce competition in the markets for the distribution of console and personal computers ('PCs') video games and for PC operating systems.",
+    "doc_id": "D01_EC_IP-22-6578",
+    "source": "European Commission",
+    "date": "2022-11-08"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.02"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C37",
+   "claim": "Facebook acquired Giphy in 2022.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.992,
+   "contradiction": 0.993,
+   "evidence": {
+    "sentence": "Facebook completed the acquisition of GIPHY on 15 May 2020, but has been required by the CMA to hold the businesses separate since 9 June 2020. In its decision of 30 November 2021 (the Phase 2 Final Report), the CMA found that the Merger had resulted or may be expected to result in a substantial lessening of competition (SLC).",
+    "doc_id": "D09_CMA_PDF_Facebook_GIPHY_Remittal_Summary_",
+    "source": "UK CMA",
+    "date": "2022-10-18"
+   },
+   "reasons": [
+    "entailment 0.99, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C38",
+   "claim": "The CMA cleared the acquisition of Juniper Networks by Cisco.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.002,
+   "contradiction": 0.991,
+   "evidence": {
+    "sentence": "The Competition and Markets Authority (CMA) hereby gives notice pursuant to section 96(2A) of the Enterprise Act 2002 (the Act) that the merger notice provided by Hewlett Packard Enterprise Company and Juniper Networks, Inc. in relation to the anticipated acquisition by Hewlett Packard Enterprise Company of Juniper Networks, Inc.",
+    "doc_id": "D11_CMA_PDF_Commencement_notice",
+    "source": "UK CMA",
+    "date": "2024-06-19"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C39",
+   "claim": "Microsoft agreed to pay USD 90 billion for Activision Blizzard.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.001,
+   "contradiction": 0.993,
+   "evidence": {
+    "sentence": "Microsoft entered into a $68.7 billion deal to buy Activision, one of the most popular video games publishers in the world, in January 2022.",
+    "doc_id": "D01_CMA_NEWS_microsoft-activision-deal-prevented-to-p",
+    "source": "UK CMA",
+    "date": "2023-04-26"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C40",
+   "claim": "The CMA cancelled its NVIDIA/Arm inquiry because it cleared the deal.",
+   "gold": "REFUTED",
+   "pred": "REFUTED",
+   "entailment": 0.001,
+   "contradiction": 0.99,
+   "evidence": {
+    "sentence": "NVIDIA abandons takeover of Arm during CMA investigation NVIDIA has abandoned its proposed deal with Arm during the CMA's in-depth investigation, following its initial finding that the merger could lead to a substantial lessening of competition. The Competition and Markets Authority (CMA) has therefore today confirmed it intends to cancel its investigation into the merger.",
+    "doc_id": "D03_CMA_NEWS_nvidia-abandons-takeover-of-arm-during-c",
+    "source": "UK CMA",
+    "date": "2022-02-08"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C41",
+   "claim": "The US FTC sued to block Microsoft's acquisition of Activision.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.003,
+   "contradiction": 0.202,
+   "evidence": {
+    "sentence": "On 22 August 2023, the CMA imposed a Final Order that prohibits Microsoft from acquiring an interest in Activision unless it obtains prior written consent to do so from the CMA. The Parties have submitted that the Merger represents a new transaction that will prevent the concerns identified in the Final Report from arising.",
+    "doc_id": "D01_CMA_PDF_MS_A_phase_1_decision_summary_Publicatio",
+    "source": "UK CMA",
+    "date": "2023-04-26"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.20"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C42",
+   "claim": "China's SAMR approved Broadcom's acquisition of VMware.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.001,
+   "contradiction": 0.996,
+   "evidence": {
+    "sentence": "CMA clears Broadcom's deal to buy VMware The CMA has cleared Broadcom's $69 billion purchase of VMware following an in-depth Phase 2 investigation. Broadcom, a global technology company, makes and sells hardware components used in computer servers.",
+    "doc_id": "D02_CMA_NEWS_cma-clears-broadcom-s-deal-to-buy-vmware",
+    "source": "UK CMA",
+    "date": "2023-08-21"
+   },
+   "reasons": [
+    "contradicting text is from European Commission, the claim is about ['OTHER']",
+    "entailment 0.00, contradiction 1.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C43",
+   "claim": "Microsoft paid $650 million to Inflection.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.0,
+   "contradiction": 0.002,
+   "evidence": {
+    "sentence": "The Competition and Markets Authority (CMA) has found that the transaction described below involving the acquisition by Microsoft Corporation (Microsoft) of certain assets of Inflection AI, Inc.",
+    "doc_id": "D13_CMA_PDF_Summary_of_phase_1_decision",
+    "source": "UK CMA",
+    "date": "2024-03-19"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C44",
+   "claim": "The CMA reviewed Google's acquisition of Fitbit.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.984,
+   "contradiction": 0.004,
+   "evidence": {
+    "sentence": "The European Commission has opened an in-depth investigation to assess the proposed acquisition of Fitbit by Google under the EU Merger Regulation. The Commission is concerned that the proposed transaction would further entrench Google's market position in the online advertising markets by increasing the already vast amount of data that Google could use for personalisation of the ads it serves and displays.",
+    "doc_id": "D07_EC_IP-20-1446",
+    "source": "European Commission",
+    "date": "2020-08-04"
+   },
+   "reasons": [
+    "new names ['CMA']",
+    "entailment 0.98, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C45",
+   "claim": "Figma's chief executive opposed the regulators' decisions.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.001,
+   "contradiction": 0.027,
+   "evidence": {
+    "sentence": "The abandonment follows the findings of the Commission's in-depth investigation and the sending of a Statement of Objections on 17 November 2023. Executive Vice-President Margrethe Vestager , in charge of competition policy, said: \" Adobe and Figma are both leading global software companies.",
+    "doc_id": "D04_EC_MEX-23-6746",
+    "source": "European Commission",
+    "date": "2023-12-19"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.03"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C46",
+   "claim": "Amazon's share price fell after the iRobot investigation.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.001,
+   "contradiction": 0.018,
+   "evidence": {
+    "sentence": "Amazon.com, Inc (Amazon) agreed to acquire iRobot Corporation (iRobot) for $1.7 billion on 4 August 2022 (the Merger). Amazon and iRobot are together referred to as the Parties and for statements referring to the future, as the Merged Entity.",
+    "doc_id": "D05_CMA_PDF_Summary_of_phase_1_decision_",
+    "source": "UK CMA",
+    "date": "2022-08-04"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.02"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C47",
+   "claim": "The Japanese competition authority cleared NVIDIA's acquisition of Mellanox.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.37,
+   "contradiction": 0.993,
+   "evidence": {
+    "sentence": "Through its acquisition of Mellanox, approved by the Commission in December 2019 and completed in April 2020, NVIDIA also supplies network interconnect products and solutions. Arm, headquartered in the UK, is owned and controlled by SoftBank Group Corp., a Japanese multinational holding company which owns stakes in many technology, energy and financial companies and runs Vision Fund, the world's largest technology-focused venture capital fund.",
+    "doc_id": "D03_EC_IP-21-5624",
+    "source": "European Commission",
+    "date": "2021-10-27"
+   },
+   "reasons": [
+    "contradicting text is from European Commission, the claim is about ['OTHER']",
+    "entailment 0.37, contradiction 0.99"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C48",
+   "claim": "Microsoft plans to acquire OpenAI outright in 2026.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.001,
+   "contradiction": 0.009,
+   "evidence": {
+    "sentence": "In January 2025, however, Microsoft announced that the Parties have renegotiated elements of Microsoft's exclusivity, including moving to a model whereby for new compute capacity Microsoft will have a right of first refusal (other than for OpenAI API workloads, which remain exclusive to Microsoft).",
+    "doc_id": "D15_CMA_PDF_1_MS_OAI_Summary",
+    "source": "UK CMA",
+    "date": "2019-07"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.01"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C49",
+   "claim": "HPE paid $14 billion for Juniper Networks.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.0,
+   "contradiction": 0.001,
+   "evidence": {
+    "sentence": "Commission approves acquisition of Juniper by HPE The European Commission has approved unconditionally, under the EU Merger Regulation, the proposed acquisition of Juniper Networks, Inc.",
+    "doc_id": "D11_EC_IP-24-4101",
+    "source": "European Commission",
+    "date": "2024-08-01"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C50",
+   "claim": "Adobe paid Figma a termination fee of $1 billion.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.0,
+   "contradiction": 0.003,
+   "evidence": {
+    "sentence": "Statement by Executive Vice-President Vestager on announcement by Adobe to abandon the acquisition of Figma The Commission took note of Adobe's and Figma's decision to terminate their agreement according to which Adobe intended to acquire sole control over Figma. This marks the end of the Commission's investigation into this transaction.",
+    "doc_id": "D04_EC_MEX-23-6746",
+    "source": "European Commission",
+    "date": "2023-12-19"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C51",
+   "claim": "Sony appealed the European Commission's Activision decision.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.003,
+   "contradiction": 0.131,
+   "evidence": {
+    "sentence": "In particular, the Commission found that: Microsoft would have no incentive to refuse to distribute Activision's games to Sony , which is the leading distributor of console games worldwide, including in the European Economic Area ('EEA') where there are four Sony PlayStation consoles for every Microsoft Xbox console bought by gamers. Indeed, Microsoft would have strong incentives to continue distributing Activision's games via a device as popular as Sony's PlayStation.",
+    "doc_id": "D01_EC_IP-23-2705",
+    "source": "European Commission",
+    "date": "2023-05-15"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.13"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C52",
+   "claim": "The CMA fined Broadcom for gun-jumping.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "REFUTED",
+   "entailment": 0.0,
+   "contradiction": 0.966,
+   "evidence": {
+    "sentence": "Broadcom and its subsidiaries remain in full compliance with the Interim Undertakings and will continue actively to keep the CMA informed of any material developments in accordance with paragraph 8 of the Interim Undertakings.",
+    "doc_id": "D02_CMA_PDF_A_Notice_of_acceptance_of_interim_undert",
+    "source": "UK CMA",
+    "date": "2023-03-29"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.97"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C53",
+   "claim": "Meta appealed the CMA's Kustomer decision.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.002,
+   "contradiction": 0.958,
+   "evidence": {
+    "sentence": "The approval is conditional on full compliance with commitments offered by Meta. The decision follows an in-depth investigation of Meta's proposed acquisition of Kustomer.",
+    "doc_id": "D08_EC_MEX-22-670",
+    "source": "European Commission",
+    "date": "2022-01-28"
+   },
+   "reasons": [
+    "contradicting text is from European Commission, the claim is about ['CMA']",
+    "entailment 0.00, contradiction 0.96"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C54",
+   "claim": "Anthropic's annual revenue exceeded $1 billion in 2024.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "SUPPORTED",
+   "entailment": 0.634,
+   "contradiction": 0.128,
+   "evidence": {
+    "sentence": "The Partnership involves the following core elements: (a) A $4 billion investment by Amazon in Anthropic, with $1.25 billion invested in September 2023 and $2.75 billion in March 2024, which is convertible into non-voting equity in certain circumstances. (b) A non-exclusive arrangement for the supply of compute by AWS to Anthropic, including use of AWS Trainium and Inferentia chips to build, train, and deploy its future FMs.",
+    "doc_id": "D14_CMA_PDF_Summary_of_phase_1_decision_111024",
+    "source": "UK CMA",
+    "date": "2023-09"
+   },
+   "reasons": [
+    "entailment 0.63, contradiction 0.13"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C55",
+   "claim": "AMD closed the Xilinx acquisition in February 2022.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.0,
+   "contradiction": 0.037,
+   "evidence": {
+    "sentence": "Mergers: Commission clears acquisition of Xilinx by AMD The European Commission has approved, under the EU Merger Regulation, the proposed acquisition of Xilinx, Inc. by Advanced Micro Devices, Inc., both of the US. Xilinx is a global semiconductor company primarily active in the supply of field programmable gate arrays ('FPGAs').",
+    "doc_id": "D10_EC_MEX-21-3383",
+    "source": "European Commission",
+    "date": "2021-07-01"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.04"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C56",
+   "claim": "Shutterstock paid $53 million for Giphy.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.0,
+   "contradiction": 0.003,
+   "evidence": {
+    "sentence": "On 23 June 2023, Meta completed Giphy's sale to Shutterstock, Inc. This brings the merger investigation to a close.",
+    "doc_id": "D09_CMA_PDF_Meta_GIPHY_case_closure_summary",
+    "source": "UK CMA",
+    "date": "2023-06-23"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C57",
+   "claim": "The European Commission investigated Microsoft's partnership with OpenAI under merger rules.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.013,
+   "contradiction": 0.008,
+   "evidence": {
+    "sentence": "Invitation to comment: closed 8 December 2023: The CMA is considering whether it is or may be the case that Microsoft's partnership with OpenAI, or any changes thereto, has resulted in the creation of a relevant merger situation under the merger provisions of the Enterprise Act 2002 and, if so, whether the creation of that situation may be expected to result in a substantial lessening of competition within any market or markets in the United Kingdom for goods or services. To assist it with this assessment, the CMA invites comments from any interested party, in advance of the CMA's formal investigation starting.",
+    "doc_id": "D15_CMA_CASE_microsoft-slash-openai-partnership-merge",
+    "source": "UK CMA",
+    "date": "2025-03-05"
+   },
+   "reasons": [
+    "entailment 0.01, contradiction 0.01"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C58",
+   "claim": "NVIDIA paid $6.9 billion for Mellanox.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "NOT_ENOUGH_INFO",
+   "entailment": 0.0,
+   "contradiction": 0.002,
+   "evidence": {
+    "sentence": "Through its acquisition of Mellanox, approved by the Commission in December 2019 and completed in April 2020, NVIDIA also supplies network interconnect products and solutions.",
+    "doc_id": "D03_EC_IP-21-5624",
+    "source": "European Commission",
+    "date": "2021-10-27"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.00"
+   ],
+   "rounds": 1
+  },
+  {
+   "claim_id": "C59",
+   "claim": "The Competition Appeal Tribunal overturned the CMA's Broadcom decision.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "REFUTED",
+   "entailment": 0.0,
+   "contradiction": 0.973,
+   "evidence": {
+    "sentence": "In this case, having carefully considered the evidence and found no competition concerns, we have concluded the deal can go ahead. More information can be found on the CMA's Broadcom / VMware case page .",
+    "doc_id": "D02_CMA_NEWS_cma-clears-broadcom-s-deal-to-buy-vmware",
+    "source": "UK CMA",
+    "date": "2023-08-21"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.97"
+   ],
+   "rounds": 2
+  },
+  {
+   "claim_id": "C60",
+   "claim": "Google sold Fitbit's health data business after the merger.",
+   "gold": "NOT_ENOUGH_INFO",
+   "pred": "REFUTED",
+   "entailment": 0.003,
+   "contradiction": 0.956,
+   "evidence": {
+    "sentence": "Executive Vice-President Margrethe Vestager , in charge of competition policy, said: \"We can approve the proposed acquisition of Fitbit by Google because the commitments will ensure that the market for wearables and the nascent digital health space will remain open and competitive. The commitments will determine how Google can use the data collected for ad purposes, how interoperability between competing wearables and Android will be safeguarded and how users can continue to share health and fitness data, if they choose to.\" Today's decision follows an in-depth investigation of the proposed transaction, which combines Google's and Fitbit's complementary activities.",
+    "doc_id": "D07_EC_IP-20-2484",
+    "source": "European Commission",
+    "date": "2020-12-17"
+   },
+   "reasons": [
+    "entailment 0.00, contradiction 0.96"
+   ],
+   "rounds": 1
+  }
+ ]
+}

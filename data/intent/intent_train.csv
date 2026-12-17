@@ -1,0 +1,270 @@
+text,label,max_jaccard_to_eval
+Who acquired Instagram?,relationship,0.5
+List all targets of Thermo Fisher in the collection.,relationship,0.17
+Which company owns Xilinx now?,relationship,0.22
+Which filing uses the words 'issues statement' together with iRobot?,exact,0.18
+Quote the sentence that mentions Article 22 referral in the Cisco case.,exact,0.18
+Which acquirer is linked to Instagram?,relationship,0.2
+Which companies are connected to Amazon through acquisitions?,relationship,0.25
+Who tried to buy Instagram?,relationship,0.38
+What did the watchdog think about the VMware acquisition?,semantic,0.36
+"Did the buyer of Cerner have any other deal reviewed by the CMA, and with what outcome?",multi_hop,0.32
+Is it true that the EC both cleared and blocked Slack?,contradiction,0.18
+When did the British competition authority open its investigation into Thermo Fisher/PPD?,temporal,0.37
+How long did the review of Salesforce buying Slack take?,temporal,0.2
+What happened to the AMD/Xilinx review in 2022?,temporal,0.42
+When did the EC open its investigation into Facebook/Instagram?,temporal,0.44
+"In simple words, what was wrong with the Adobe/Figma merger?",semantic,0.33
+Summarise the reasoning behind the decision on Figma.,semantic,0.17
+Who sold Mistral and to whom?,relationship,0.12
+"Which regulator blocked the deal involving the maker of Figma Design, and was it later changed?",multi_hop,0.41
+How much more did Microsoft pay for LinkedIn than for its other acquisition?,multi_hop,0.5
+Which merger has reference ME/6983/22?,exact,0.55
+Summarise the reasoning behind the decision on Juniper.,semantic,0.13
+Was it Amazon or its renamed parent company that was ordered to sell MGM?,contradiction,0.44
+How much more did Amazon pay for MGM than for its other acquisition?,multi_hop,0.41
+Quote the sentence that mentions remedies in the Apple case.,exact,0.2
+Summarise the reasoning behind the decision on Ansys.,semantic,0.14
+What was the lawyers who advised after the Microsoft deal?,unanswerable,0.27
+Why do the documents give different figures for Kustomer?,contradiction,0.12
+Documents mentioning Cisco and commitments,exact,0.12
+Which companies has IBM bought?,relationship,0.23
+What is case M.10646 about?,exact,0.15
+Show passages with the phrase Article 22 referral.,exact,0.12
+"In simple words, what was wrong with the IBM/HashiCorp merger?",semantic,0.19
+Why do the documents give different figures for HashiCorp?,contradiction,0.12
+Was the Shazam approval conditional or unconditional?,contradiction,0.21
+Which companies has NVIDIA bought?,relationship,0.33
+What changed between September and July 2021 in the eTraveli case?,temporal,0.3
+What happened after October 2021 in the Oracle case?,temporal,0.38
+Did Brussels find concerns about PPD or not?,contradiction,0.29
+Who sold Activision Blizzard and to whom?,relationship,0.25
+Which companies are connected to Nokia through acquisitions?,relationship,0.25
+In which year did the competition regulator decide on Looker?,temporal,0.29
+What is the competition story behind Microsoft and Activision Blizzard?,semantic,0.25
+Is the price of Juniper €1.56 billion or $61 billion?,contradiction,0.43
+Do the sources disagree about the Xilinx deal?,contradiction,0.2
+What did the US Department of Justice say about Cerner?,unanswerable,0.31
+Which acquirer is linked to Three?,relationship,0.2
+On what date was the Looker acquisition cleared?,temporal,0.2
+The company whose deal was cleared after phase 2 in 2024 - what did Brussels decide about it?,multi_hop,0.4
+Documents mentioning Qualcomm and undertakings in lieu,exact,0.18
+Why do the documents give different figures for Activision Blizzard?,contradiction,0.11
+Search for 'Apple Shazam' exactly.,exact,0.09
+"Which decision came first, the EC's or the CMA's on Mistral?",temporal,0.47
+Is it true that the competition regulator both cleared and blocked LinkedIn?,contradiction,0.22
+What will Brussels decide next year about Google?,unanswerable,0.27
+What is the competition story behind Alphabet and Anthropic?,semantic,0.2
+What did the watchdog think about the iRobot acquisition?,semantic,0.36
+Who tried to buy Cerner?,relationship,0.38
+Which regulators reviewed Viasat's deal with Inmarsat?,relationship,0.24
+How could the Instagram purchase hurt customers?,semantic,0.16
+Show passages with the phrase substantial lessening of competition.,exact,0.16
+Which regulators reviewed Booking's deal with eTraveli?,relationship,0.24
+When did the British competition authority open its investigation into Vodafone/Three?,temporal,0.39
+List all targets of Amazon in the collection.,relationship,0.25
+How would consumers be affected if Microsoft owned LinkedIn?,semantic,0.14
+On what date was the HashiCorp acquisition cleared?,temporal,0.2
+Which number is correct for the Qualcomm fine?,contradiction,0.15
+Which regulators reviewed Apple's deal with Shazam?,relationship,0.24
+Which merger has reference IP/22/7835?,exact,0.42
+What will the EU decide next year about IBM?,unanswerable,0.25
+Was the LinkedIn approval conditional or unconditional?,contradiction,0.21
+"Did the buyer of Autotalks have any other deal reviewed by the British competition authority, and with what outcome?",multi_hop,0.25
+What is the lawyers who advised of Inmarsat?,unanswerable,0.36
+Documents mentioning Uber and commitments,exact,0.12
+What happened after December 2025 in the Thermo Fisher case?,temporal,0.46
+"In simple words, what was wrong with the Google/Looker merger?",semantic,0.19
+Which companies are connected to AMD through acquisitions?,relationship,0.25
+What does the abbreviation ABK mean in the documents?,exact,0.36
+What is HPE's share price today?,unanswerable,0.31
+What did the US Department of Justice say about iRobot?,unanswerable,0.31
+How long did the review of Uber buying Careem take?,temporal,0.2
+Was the Salesforce/Slack deal worth £1.5 million or €1.56 billion?,contradiction,0.38
+What is Meta's share price today?,unanswerable,0.31
+"Did the buyer of Ansys have any other deal reviewed by Brussels, and with what outcome?",multi_hop,0.27
+Compare how the EC and the CMA treated Alphabet's acquisition of Anthropic.,multi_hop,0.28
+Who acquired Cerner?,relationship,0.5
+What is case ME/7011/22 about?,exact,0.31
+What happened to the Microsoft/LinkedIn review in 2023?,temporal,0.42
+Was it Broadcom or its renamed parent company that was ordered to sell VMware?,contradiction,0.44
+What happened to the Nokia/Infinera review in 2024?,temporal,0.42
+Summarise the reasoning behind the decision on Activision Blizzard.,semantic,0.19
+Quote the sentence that mentions remedies in the Cisco case.,exact,0.2
+"Did the buyer of Inmarsat have any other deal reviewed by the EC, and with what outcome?",multi_hop,0.27
+Who sold Inmarsat and to whom?,relationship,0.12
+What does the abbreviation EEA mean in the documents?,exact,0.27
+Were there conflicting decisions on Alphabet and Anthropic?,contradiction,0.1
+Which companies has AMD bought?,relationship,0.23
+Which company owns Kustomer now?,relationship,0.22
+"Which decision came first, the EC's or the CMA's on Cerner?",temporal,0.47
+What changed between October and March 2020 in the Xilinx case?,temporal,0.37
+What did the watchdog think about the Activision Blizzard acquisition?,semantic,0.33
+How could the Three purchase hurt customers?,semantic,0.16
+"Which regulator blocked the deal involving the maker of GIFs, and was it later changed?",multi_hop,0.43
+What was the timeline of the Viasat Inmarsat investigation?,temporal,0.27
+What is the most recent decision on Qualcomm/Autotalks?,temporal,0.2
+Quote the sentence that mentions undertakings in lieu in the Booking case.,exact,0.19
+What did the watchdog think about the eTraveli acquisition?,semantic,0.36
+Find documents that mention Three.,exact,0.29
+What is the competition story behind Google and Looker?,semantic,0.2
+Who is the CEO of Three?,unanswerable,0.44
+"In simple words, what was wrong with the Nokia/Infinera merger?",semantic,0.19
+What harm did regulators expect from the Amazon deal?,semantic,0.19
+What changed between April and July 2025 in the Three case?,temporal,0.37
+What did the US Department of Justice say about Ansys?,unanswerable,0.31
+On what date was the Activision Blizzard acquisition cleared?,temporal,0.25
+Do the sources disagree about the Looker deal?,contradiction,0.2
+What were the exact terms of the confidential settlement between AMD and Xilinx?,unanswerable,0.17
+"In simple words, what was wrong with the Amazon/iRobot merger?",semantic,0.31
+One document says the deal was cleared and another says blocked - which is right for Shazam?,contradiction,0.19
+Which acquirer was investigated by both regulators and also had a partnership reviewed?,multi_hop,0.3
+Which number is correct for the Viasat fine?,contradiction,0.15
+Is the price of Tower Semiconductor $69 billion or £50.5 million?,contradiction,0.29
+Which companies has Viasat bought?,relationship,0.23
+Where does the term relevant merger situation appear for IBM/HashiCorp?,exact,0.16
+Which companies has Qualcomm bought?,relationship,0.23
+How much more did IBM pay for HashiCorp than for its other acquisition?,multi_hop,0.41
+Is the price of Shazam £1.5 million or $1.7 billion?,contradiction,0.4
+How would consumers be affected if Salesforce owned Slack?,semantic,0.07
+"In simple words, what was wrong with the Intel/Tower Semiconductor merger?",semantic,0.18
+Were there conflicting decisions on Microsoft and LinkedIn?,contradiction,0.15
+"Which decision came first, the EC's or the CMA's on Inmarsat?",temporal,0.47
+"Did the buyer of PPD have any other deal reviewed by the UK regulator, and with what outcome?",multi_hop,0.26
+Who is the buyer of Shazam?,relationship,0.44
+Show passages with the phrase Phase 2.,exact,0.17
+"Did the buyer of iRobot have any other deal reviewed by the competition regulator, and with what outcome?",multi_hop,0.26
+In which year did the competition regulator decide on PPD?,temporal,0.29
+Explain the competition problem with Adobe taking over Figma.,semantic,0.2
+Is the price of Xilinx £50.5 million or £1.5 million?,contradiction,0.43
+How much more did Google pay for Looker than for its other acquisition?,multi_hop,0.41
+Find documents that mention MGM.,exact,0.29
+What happened after June 2022 in the Oracle case?,temporal,0.38
+Why was the Competition and Markets Authority worried about Thermo Fisher buying PPD?,semantic,0.33
+Which merger has reference M.10646?,exact,0.33
+Find every document containing 'issues statement'.,exact,0.07
+Why was the UK regulator worried about Vodafone buying Three?,semantic,0.31
+What is the most recent decision on IBM/HashiCorp?,temporal,0.2
+What was the timeline of the Nokia Infinera investigation?,temporal,0.27
+Which regulators reviewed Cisco's deal with Splunk?,relationship,0.24
+What did the US FTC decide about Microsoft/Mistral?,unanswerable,0.43
+What was the timeline of the Facebook Instagram investigation?,temporal,0.27
+What happened to the Microsoft/LinkedIn review in 2025?,temporal,0.42
+Which firms did Apple acquire or partner with?,relationship,0.2
+What did the DOJ decide about Broadcom/VMware?,unanswerable,0.55
+Search for 'Adobe Figma' exactly.,exact,0.17
+What did the watchdog think about the MGM acquisition?,semantic,0.36
+What did the watchdog think about the Xilinx acquisition?,semantic,0.36
+What changed between July and April 2020 in the Figma case?,temporal,0.37
+Documents mentioning Cisco and Phase 2,exact,0.18
+What is case IP/22/7835 about?,exact,0.14
+Which number is correct for the Vodafone fine?,contradiction,0.15
+Who sold VMware and to whom?,relationship,0.18
+On what date was the Juniper acquisition cleared?,temporal,0.2
+"For the deal that Brussels cleared in 2021, what did the other regulator decide?",multi_hop,0.35
+What happened to the Vodafone/Three review in 2023?,temporal,0.42
+"After the Competition and Markets Authority ordered a sale, what happened to the buyer's other acquisitions?",multi_hop,0.29
+What were the exact terms of the confidential settlement between Alphabet and Anthropic?,unanswerable,0.17
+Who acquired Autotalks?,relationship,0.5
+What is the private email address of the case officer?,unanswerable,0.29
+Was Careem still under review in 2022?,temporal,0.07
+How much more did Nokia pay for Infinera than for its other acquisition?,multi_hop,0.41
+Which companies are connected to Facebook through acquisitions?,relationship,0.29
+Compare how the EC and the CMA treated HPE's acquisition of Juniper.,multi_hop,0.28
+What were the exact terms of the confidential settlement between Microsoft and Mistral?,unanswerable,0.23
+Who tried to buy HashiCorp?,relationship,0.38
+What harm did regulators expect from the Oracle deal?,semantic,0.18
+What is the competition story behind Vodafone and Three?,semantic,0.2
+One document says the deal was cleared and another says blocked - which is right for Instagram?,contradiction,0.19
+Is it true that the EC both cleared and blocked MGM?,contradiction,0.18
+Was it Amazon or its renamed parent company that was ordered to sell iRobot?,contradiction,0.44
+What changed between December and April 2024 in the iRobot case?,temporal,0.37
+Summarise the reasoning behind the decision on Autotalks.,semantic,0.13
+Who is the CEO of Careem?,unanswerable,0.44
+What is the number of employees of Looker?,unanswerable,0.33
+Why was the EC worried about Microsoft buying Mistral?,semantic,0.33
+What is the number of employees?,unanswerable,0.36
+Was HashiCorp still under review in 2020?,temporal,0.07
+Where does the term issues statement appear for Apple/Shazam?,exact,0.17
+How much more did Alphabet pay for Anthropic than for its other acquisition?,multi_hop,0.41
+Look up ME/7011/22.,exact,0.25
+What did the US FTC decide about IBM/HashiCorp?,unanswerable,0.33
+What changed between December and June 2024 in the Infinera case?,temporal,0.33
+Is it true that the British competition authority both cleared and blocked Activision Blizzard?,contradiction,0.15
+How much more did Qualcomm pay for Autotalks than for its other acquisition?,multi_hop,0.41
+What were the exact terms of the confidential settlement between HPE and Juniper?,unanswerable,0.17
+Which filing uses the words 'Article 22 referral' together with eTraveli?,exact,0.17
+How would consumers be affected if Nokia owned Infinera?,semantic,0.07
+Why was Brussels worried about Microsoft buying LinkedIn?,semantic,0.27
+What did the US Department of Justice say about Shazam?,unanswerable,0.31
+Was Figma still under review in 2024?,temporal,0.14
+Look up ME 7101/24.,exact,0.07
+What is the most recent decision on Microsoft/LinkedIn?,temporal,0.25
+What is Apple's share price today?,unanswerable,0.31
+Search for 'Microsoft LinkedIn' exactly.,exact,0.2
+List all targets of Uber in the collection.,relationship,0.18
+"After the British competition authority ordered a sale, what happened to the buyer's other acquisitions?",multi_hop,0.3
+Is it true that Brussels both cleared and blocked Careem?,contradiction,0.13
+Search for 'Intel Tower Semiconductor' exactly.,exact,0.08
+Do the sources disagree about the Instagram deal?,contradiction,0.2
+Find documents that mention Activision Blizzard.,exact,0.25
+Do the sources disagree about the Shazam deal?,contradiction,0.2
+Why was the EC worried about Facebook buying Instagram?,semantic,0.33
+What is the integration plan?,unanswerable,0.27
+"Which decision came first, the EC's or the CMA's on Slack?",temporal,0.47
+Quote the sentence that mentions initial enforcement order in the Intel case.,exact,0.18
+What is the termination fee of Shazam?,unanswerable,0.33
+What is the share price?,unanswerable,0.36
+Quote the sentence that mentions Phase 2 in the NVIDIA case.,exact,0.19
+What will the EU decide next year about Amazon?,unanswerable,0.25
+Which acquirer is linked to Autotalks?,relationship,0.2
+Which companies has Booking bought?,relationship,0.23
+How many employees does Arm have?,unanswerable,0.08
+"After Brussels ordered a sale, what happened to the buyer's other acquisitions?",multi_hop,0.33
+Which regulators reviewed HPE's deal with Juniper?,relationship,0.24
+What harm did regulators expect from the Uber deal?,semantic,0.18
+Did the EC find concerns about Xilinx or not?,contradiction,0.36
+What harm did regulators expect from the NVIDIA deal?,semantic,0.18
+How could the Shazam purchase hurt customers?,semantic,0.16
+Were there conflicting decisions on Microsoft and Mistral?,contradiction,0.15
+"Did the buyer of Slack have any other deal reviewed by the competition regulator, and with what outcome?",multi_hop,0.26
+Why do regulators care about big tech buying start-ups?,semantic,0.11
+"Did the buyer of iRobot have any other deal reviewed by the Competition and Markets Authority, and with what outcome?",multi_hop,0.25
+What is China's SAMR decision of Splunk?,unanswerable,0.31
+One document says the deal was cleared and another says blocked - which is right for Cerner?,contradiction,0.19
+Which number is correct for the Cisco fine?,contradiction,0.15
+In which year did the British competition authority decide on Careem?,temporal,0.28
+What is Qualcomm's share price today?,unanswerable,0.31
+What were the main concerns about this kind of tech takeover?,semantic,0.22
+What is the most recent decision on Broadcom/VMware?,temporal,0.2
+"After the EC ordered a sale, what happened to the buyer's other acquisitions?",multi_hop,0.33
+Who is the buyer of MGM?,relationship,0.44
+The company whose deal was cleared after phase 2 in 2020 - what did Brussels decide about it?,multi_hop,0.4
+List all targets of Nokia in the collection.,relationship,0.18
+List the documents containing the word Inmarsat.,exact,0.14
+Which documents mention the Statement of Objections?,exact,0.55
+How could the Juniper purchase hurt customers?,semantic,0.16
+One document says the deal was cleared and another says blocked - which is right for Inmarsat?,contradiction,0.19
+"For the deal that the Competition and Markets Authority cleared in 2020, what did the other regulator decide?",multi_hop,0.31
+Which number is correct for the Microsoft fine?,contradiction,0.19
+Was it Google or its renamed parent company that was ordered to sell Looker?,contradiction,0.44
+Find every document containing 'Phase 2'.,exact,0.11
+Compare how the EC and the CMA treated NVIDIA's acquisition of Arm.,multi_hop,0.28
+When was the deal between Broadcom and VMware abandoned?,temporal,0.36
+How many employees does Three have?,unanswerable,0.08
+Tell me the integration plan for NVIDIA.,unanswerable,0.13
+Was the Salesforce/Slack deal worth £50.5 million or $61 billion?,contradiction,0.47
+On what date was the Mistral acquisition cleared?,temporal,0.2
+"Did the buyer of eTraveli have any other deal reviewed by the European Commission, and with what outcome?",multi_hop,0.26
+What does the abbreviation RVC mean in the documents?,exact,0.27
+Find every document containing 'interim order'.,exact,0.07
+What is case IP/23/2705 about?,exact,0.14
+On what date was the Cerner acquisition cleared?,temporal,0.2
+Is it true that the competition regulator both cleared and blocked Splunk?,contradiction,0.22
+What harm did regulators expect from the Microsoft deal?,semantic,0.25
+What did the US Department of Justice say about Careem?,unanswerable,0.31
+When did the CMA open its investigation into Viasat/Inmarsat?,temporal,0.44
+Who tried to buy PPD?,relationship,0.38
+"Which regulator blocked the deal involving the maker of Kindle, and was it later changed?",multi_hop,0.43
+Compare how the EC and the CMA treated Synopsys's acquisition of Ansys.,multi_hop,0.28
+"Did the buyer of eTraveli have any other deal reviewed by the CMA, and with what outcome?",multi_hop,0.32

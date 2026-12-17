@@ -1,0 +1,102 @@
+{
+ "tfidf": {
+  "recall@k": 0.4614674441205052,
+  "hit@k": 0.8163265306122449,
+  "mrr": 0.60348234531908,
+  "latency_ms": 1.837652556750239,
+  "recall_by_type": {
+   "exact": 0.75,
+   "semantic": 0.307,
+   "temporal": 0.417,
+   "relationship": 0.473,
+   "multi_hop": 0.285,
+   "contradiction": 0.547
+  }
+ },
+ "bm25": {
+  "recall@k": 0.46418853255587944,
+  "hit@k": 0.8163265306122449,
+  "mrr": 0.5605442176870747,
+  "latency_ms": 0.9717260088239398,
+  "recall_by_type": {
+   "exact": 0.722,
+   "semantic": 0.307,
+   "temporal": 0.417,
+   "relationship": 0.417,
+   "multi_hop": 0.347,
+   "contradiction": 0.603
+  }
+ },
+ "dense": {
+  "recall@k": 0.5117832847424684,
+  "hit@k": 0.8163265306122449,
+  "mrr": 0.6595724003887267,
+  "latency_ms": 36.25315549422284,
+  "recall_by_type": {
+   "exact": 0.5,
+   "semantic": 0.496,
+   "temporal": 0.565,
+   "relationship": 0.505,
+   "multi_hop": 0.282,
+   "contradiction": 0.789
+  }
+ },
+ "graph": {
+  "recall@k": 0.2885325558794947,
+  "hit@k": 0.4897959183673469,
+  "mrr": 0.3261904761904762,
+  "latency_ms": 2.0291172728246574,
+  "recall_by_type": {
+   "exact": 0.278,
+   "semantic": 0.022,
+   "temporal": 0.463,
+   "relationship": 0.404,
+   "multi_hop": 0.205,
+   "contradiction": 0.4
+  }
+ },
+ "hybrid": {
+  "recall@k": 0.6388241010689991,
+  "hit@k": 0.9387755102040817,
+  "mrr": 0.7859086491739552,
+  "latency_ms": 1983.331636506684,
+  "recall_by_type": {
+   "exact": 0.917,
+   "semantic": 0.391,
+   "temporal": 0.713,
+   "relationship": 0.627,
+   "multi_hop": 0.386,
+   "contradiction": 0.836
+  }
+ },
+ "adaptive": {
+  "recall@k": 0.6529397473275025,
+  "hit@k": 0.9591836734693877,
+  "mrr": 0.7430515063168124,
+  "latency_ms": 1413.5335805464765,
+  "recall_by_type": {
+   "exact": 0.917,
+   "semantic": 0.469,
+   "temporal": 0.713,
+   "relationship": 0.595,
+   "multi_hop": 0.417,
+   "contradiction": 0.836
+  },
+  "router_accuracy": 0.7959183673469388
+ },
+ "adaptive_bert": {
+  "recall@k": 0.6692662779397472,
+  "hit@k": 0.9387755102040817,
+  "mrr": 0.7593780369290574,
+  "latency_ms": 2125.803733358578,
+  "recall_by_type": {
+   "exact": 0.917,
+   "semantic": 0.502,
+   "temporal": 0.796,
+   "relationship": 0.595,
+   "multi_hop": 0.386,
+   "contradiction": 0.836
+  },
+  "router_accuracy": 0.6530612244897959
+ }
+}

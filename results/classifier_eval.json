@@ -1,0 +1,89 @@
+{
+ "accuracy": 0.7211538461538461,
+ "macro_f1": 0.5051634267200305,
+ "baseline_majority_accuracy": 0.19230769230769232,
+ "baseline_majority_macro_f1": 0.05264804003336114,
+ "report": "                    precision    recall  f1-score   support\n\n         abandoned       0.00      0.00      0.00         3\n           blocked       0.00      0.00      0.00         5\n           cleared       0.46      0.81      0.59        16\ncleared_conditions       1.00      0.80      0.89        10\n          concerns       0.57      0.74      0.64        23\n            opened       0.96      0.88      0.92        26\n             other       0.00      0.00      0.00         7\n          timeline       1.00      1.00      1.00        14\n\n          accuracy                           0.72       104\n         macro avg       0.50      0.53      0.51       104\n      weighted avg       0.67      0.72      0.68       104\n",
+ "top_features": {
+  "abandoned": [
+   "to abandon",
+   "abandon",
+   "and raster",
+   "arm during",
+   "sos",
+   "abandonment",
+   "the abandonment",
+   "and figma"
+  ],
+  "blocked": [
+   "social media",
+   "social",
+   "giphy",
+   "gifs",
+   "the uk",
+   "sell giphy",
+   "media",
+   "platforms"
+  ],
+  "cleared": [
+   "company",
+   "supplies",
+   "approves",
+   "commission approves",
+   "concluded that",
+   "activities",
+   "nuance",
+   "concluded"
+  ],
+  "cleared_conditions": [
+   "commitments",
+   "the commitments",
+   "to conditions",
+   "subject",
+   "subject to",
+   "commission clears",
+   "clears acquisition",
+   "ubisoft"
+  ],
+  "concerns": [
+   "of objections",
+   "objections",
+   "statement of",
+   "offer",
+   "commission sends",
+   "sends",
+   "objections over",
+   "over proposed"
+  ],
+  "opened": [
+   "commission opens",
+   "opens in",
+   "opens",
+   "96",
+   "section 96",
+   "2a of",
+   "2a",
+   "96 2a"
+  ],
+  "other": [
+   "meta",
+   "giphy",
+   "made",
+   "action",
+   "by meta",
+   "ieo",
+   "act for",
+   "interim"
+  ],
+  "timeline": [
+   "23",
+   "to comment",
+   "comment",
+   "invitation",
+   "invitation to",
+   "launch of",
+   "timetable",
+   "launch"
+  ]
+ }
+}

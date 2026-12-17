@@ -1,0 +1,442 @@
+=== START scripts/eval_retrieval.py 20:08
+tfidf          R@5=0.461 Hit@5=0.816 MRR=0.603 lat=2ms
+bm25           R@5=0.464 Hit@5=0.816 MRR=0.561 lat=1ms
+dense          R@5=0.512 Hit@5=0.816 MRR=0.660 lat=36ms
+graph          R@5=0.289 Hit@5=0.490 MRR=0.326 lat=2ms
+hybrid         R@5=0.639 Hit@5=0.939 MRR=0.786 lat=1983ms
+adaptive       R@5=0.653 Hit@5=0.959 MRR=0.743 lat=1414ms router_acc=0.80
+adaptive_bert  R@5=0.669 Hit@5=0.939 MRR=0.759 lat=2126ms router_acc=0.65
+tfidf {'exact': 0.75, 'semantic': 0.307, 'temporal': 0.417, 'relationship': 0.473, 'multi_hop': 0.285, 'contradiction': 0.547}
+bm25 {'exact': 0.722, 'semantic': 0.307, 'temporal': 0.417, 'relationship': 0.417, 'multi_hop': 0.347, 'contradiction': 0.603}
+dense {'exact': 0.5, 'semantic': 0.496, 'temporal': 0.565, 'relationship': 0.505, 'multi_hop': 0.282, 'contradiction': 0.789}
+graph {'exact': 0.278, 'semantic': 0.022, 'temporal': 0.463, 'relationship': 0.404, 'multi_hop': 0.205, 'contradiction': 0.4}
+hybrid {'exact': 0.917, 'semantic': 0.391, 'temporal': 0.713, 'relationship': 0.627, 'multi_hop': 0.386, 'contradiction': 0.836}
+adaptive {'exact': 0.917, 'semantic': 0.469, 'temporal': 0.713, 'relationship': 0.595, 'multi_hop': 0.417, 'contradiction': 0.836}
+adaptive_bert {'exact': 0.917, 'semantic': 0.502, 'temporal': 0.796, 'relationship': 0.595, 'multi_hop': 0.386, 'contradiction': 0.836}
+saved D:\nlp\exam_project\results\retrieval_eval.json
+=== END scripts/eval_retrieval.py exit=0 20:12
+=== START scripts/eval_multihop.py 20:12
+Q36 single=0.20 bigger_k(11)=0.40 iterative=0.40 rounds=3  gaps=[['bridge_entity: Activision Blizzard'], ['bridge_entity: Microsoft']]
+Q37 single=0.33 bigger_k(11)=0.67 iterative=0.67 rounds=3  gaps=[['bridge_entity: NVIDIA'], ['bridge_entity: Arm']]
+Q38 single=0.40 bigger_k(10)=0.60 iterative=0.40 rounds=1  gaps=[]
+Q39 single=0.00 bigger_k(11)=0.25 iterative=0.25 rounds=3  gaps=[['bridge_entity: Microsoft'], ['bridge_entity: Activision Blizzard']]
+Q40 single=0.50 bigger_k(8)=0.50 iterative=0.50 rounds=2  gaps=[['bridge_entity: Microsoft']]
+Q41 single=0.29 bigger_k(11)=0.57 iterative=0.86 rounds=2  gaps=[['missing_company: Kustomer', 'missing_regulator: European Commission']]
+Q42 single=0.33 bigger_k(8)=0.67 iterative=0.67 rounds=2  gaps=[['missing_company: Nuance']]
+Q43 single=0.17 bigger_k(8)=0.17 iterative=0.17 rounds=2  gaps=[['missing_regulator: European Commission']]
+Q44 single=1.00 bigger_k(10)=1.00 iterative=1.00 rounds=1  gaps=[]
+Q45 single=0.40 bigger_k(10)=0.80 iterative=0.40 rounds=1  gaps=[]
+Q47 single=0.67 bigger_k(10)=0.67 iterative=0.67 rounds=1  gaps=[]
+Q48 single=0.75 bigger_k(10)=1.00 iterative=0.75 rounds=1  gaps=[]
+Q49 single=1.00 bigger_k(10)=1.00 iterative=1.00 rounds=1  gaps=[]
+Q50 single=1.00 bigger_k(10)=1.00 iterative=1.00 rounds=1  gaps=[]
+{
+ "multi_hop": {
+  "single": 0.277,
+  "bigger_k": 0.478,
+  "iterative": 0.488,
+  "n": 8,
+  "avg_passages_iterative": 9.8
+ },
+ "contradiction": {
+  "single": 0.803,
+  "bigger_k": 0.911,
+  "iterative": 0.803,
+  "n": 6,
+  "avg_passages_iterative": 10.0
+ },
+ "all": {
+  "single": 0.503,
+  "bigger_k": 0.663,
+  "iterative": 0.623,
+  "n": 14,
+  "avg_passages_iterative": 9.9
+ },
+ "evidence_hop_removal": {
+  "n_queries_with_later_hops": 7,
+  "evidence_kfr_all_hops": 0.698,
+  "evidence_kfr_hop1_only": 0.509,
+  "queries_losing_facts": [
+   "Q36",
+   "Q40",
+   "Q41",
+   "Q42",
+   "Q43"
+  ]
+ }
+}
+=== END scripts/eval_multihop.py exit=0 20:13
+=== START scripts/eval_multihop.py --answers 20:13
+Q36 single=0.20 bigger_k(11)=0.40 iterative=0.40 rounds=3  gaps=[['bridge_entity: Activision Blizzard'], ['bridge_entity: Microsoft']]
+     key-fact recall full=0.45  later hops removed=0.27
+Q37 single=0.33 bigger_k(11)=0.67 iterative=0.67 rounds=3  gaps=[['bridge_entity: NVIDIA'], ['bridge_entity: Arm']]
+     key-fact recall full=0.22  later hops removed=0.11
+Q38 single=0.40 bigger_k(10)=0.60 iterative=0.40 rounds=1  gaps=[]
+Q39 single=0.00 bigger_k(11)=0.25 iterative=0.25 rounds=3  gaps=[['bridge_entity: Microsoft'], ['bridge_entity: Activision Blizzard']]
+     key-fact recall full=0.23  later hops removed=0.15
+Q40 single=0.50 bigger_k(8)=0.50 iterative=0.50 rounds=2  gaps=[['bridge_entity: Microsoft']]
+     key-fact recall full=0.27  later hops removed=0.18
+Q41 single=0.29 bigger_k(11)=0.57 iterative=0.86 rounds=2  gaps=[['missing_company: Kustomer', 'missing_regulator: European Commission']]
+     key-fact recall full=0.20  later hops removed=0.20
+Q42 single=0.33 bigger_k(8)=0.67 iterative=0.67 rounds=2  gaps=[['missing_company: Nuance']]
+     key-fact recall full=0.60  later hops removed=0.60
+Q43 single=0.17 bigger_k(8)=0.17 iterative=0.17 rounds=2  gaps=[['missing_regulator: European Commission']]
+     key-fact recall full=0.27  later hops removed=0.55
+Q44 single=1.00 bigger_k(10)=1.00 iterative=1.00 rounds=1  gaps=[]
+Q45 single=0.40 bigger_k(10)=0.80 iterative=0.40 rounds=1  gaps=[]
+Q47 single=0.67 bigger_k(10)=0.67 iterative=0.67 rounds=1  gaps=[]
+Q48 single=0.75 bigger_k(10)=1.00 iterative=0.75 rounds=1  gaps=[]
+Q49 single=1.00 bigger_k(10)=1.00 iterative=1.00 rounds=1  gaps=[]
+Q50 single=1.00 bigger_k(10)=1.00 iterative=1.00 rounds=1  gaps=[]
+{
+ "multi_hop": {
+  "single": 0.277,
+  "bigger_k": 0.478,
+  "iterative": 0.488,
+  "n": 8,
+  "avg_passages_iterative": 9.8
+ },
+ "contradiction": {
+  "single": 0.803,
+  "bigger_k": 0.911,
+  "iterative": 0.803,
+  "n": 6,
+  "avg_passages_iterative": 10.0
+ },
+ "all": {
+  "single": 0.503,
+  "bigger_k": 0.663,
+  "iterative": 0.623,
+  "n": 14,
+  "avg_passages_iterative": 9.9
+ },
+ "evidence_hop_removal": {
+  "n_queries_with_later_hops": 7,
+  "evidence_kfr_all_hops": 0.698,
+  "evidence_kfr_hop1_only": 0.509,
+  "queries_losing_facts": [
+   "Q36",
+   "Q40",
+   "Q41",
+   "Q42",
+   "Q43"
+  ]
+ },
+ "hop_removal": {
+  "n": 7,
+  "kfr_full": 0.322,
+  "kfr_hop_removed": 0.295
+ }
+}
+=== END scripts/eval_multihop.py --answers exit=0 20:18
+=== START scripts/eval_answers.py 20:18
+[1/55] Q01 exact         kfr=0.8333333333333334 cb_kfr=0.6666666666666666 verdict=UNSUPPORTED abst=False 13s
+[2/55] Q02 exact         kfr=0.5 cb_kfr=0.0 verdict=UNSUPPORTED abst=False 11s
+[3/55] Q03 exact         kfr=1.0 cb_kfr=0.0 verdict=CONTRADICTED abst=False 7s
+[4/55] Q04 exact         kfr=1.0 cb_kfr=0.0 verdict=CONTRADICTED abst=False 15s
+[5/55] Q05 exact         kfr=0.7142857142857143 cb_kfr=0.0 verdict=SUPPORTED abst=False 12s
+[6/55] Q06 exact         kfr=1.0 cb_kfr=0.6666666666666666 verdict=UNSUPPORTED abst=False 11s
+[7/55] Q07 exact         kfr=0.42857142857142855 cb_kfr=0.2857142857142857 verdict=UNSUPPORTED abst=False 13s
+[8/55] Q08 exact         kfr=1.0 cb_kfr=1.0 verdict=CONTRADICTED abst=False 8s
+[9/55] Q09 exact         kfr=0.0 cb_kfr=0.0 verdict=UNSUPPORTED abst=False 8s
+[10/55] Q10 semantic      kfr=0.0 cb_kfr=0.0 verdict=UNSUPPORTED abst=False 10s
+[11/55] Q11 semantic      kfr=0.0 cb_kfr=0.0 verdict=CONTRADICTED abst=False 8s
+[12/55] Q12 semantic      kfr=0.0 cb_kfr=0.0 verdict=ABSTAINED abst=True 11s
+[13/55] Q13 semantic      kfr=0.1875 cb_kfr=0.0 verdict=CONTRADICTED abst=False 23s
+[14/55] Q14 semantic      kfr=0.0 cb_kfr=0.0 verdict=CONTRADICTED abst=False 11s
+[15/55] Q15 semantic      kfr=1.0 cb_kfr=0.0 verdict=SUPPORTED abst=False 12s
+[16/55] Q16 semantic      kfr=0.15384615384615385 cb_kfr=0.0 verdict=SUPPORTED abst=False 8s
+[17/55] Q17 semantic      kfr=0.0 cb_kfr=0.0 verdict=UNSUPPORTED abst=False 13s
+[18/55] Q18 semantic      kfr=0.3333333333333333 cb_kfr=0.0 verdict=SUPPORTED abst=False 8s
+[19/55] Q19 temporal      kfr=1.0 cb_kfr=0.0 verdict=UNSUPPORTED abst=False 10s
+[20/55] Q20 temporal      kfr=0.3333333333333333 cb_kfr=0.0 verdict=PARTIALLY_SUPPORTED abst=False 23s
+[21/55] Q21 temporal      kfr=0.5714285714285714 cb_kfr=0.0 verdict=UNSUPPORTED abst=False 11s
+[22/55] Q22 temporal      kfr=0.8 cb_kfr=0.0 verdict=CONTRADICTED abst=False 14s
+[23/55] Q23 temporal      kfr=0.4166666666666667 cb_kfr=0.0 verdict=CONTRADICTED abst=False 9s
+[24/55] Q24 temporal      kfr=0.3333333333333333 cb_kfr=0.0 verdict=SUPPORTED abst=False 10s
+[25/55] Q25 temporal      kfr=0.7777777777777778 cb_kfr=0.0 verdict=CONTRADICTED abst=False 12s
+[26/55] Q26 temporal      kfr=0.8571428571428571 cb_kfr=0.0 verdict=SUPPORTED abst=False 15s
+[27/55] Q27 temporal      kfr=0.0 cb_kfr=0.0 verdict=SUPPORTED abst=False 11s
+[28/55] Q28 relationship  kfr=0.25 cb_kfr=0.0 verdict=CONTRADICTED abst=False 42s
+[29/55] Q29 relationship  kfr=0.2 cb_kfr=0.0 verdict=SUPPORTED abst=False 6s
+[30/55] Q30 relationship  kfr=0.2222222222222222 cb_kfr=0.1111111111111111 verdict=SUPPORTED abst=False 7s
+[31/55] Q31 relationship  kfr=0.5 cb_kfr=0.0 verdict=CONTRADICTED abst=False 15s
+[32/55] Q32 relationship  kfr=0.25 cb_kfr=0.0 verdict=SUPPORTED abst=False 14s
+[33/55] Q33 relationship  kfr=1.0 cb_kfr=0.0 verdict=SUPPORTED abst=False 7s
+[34/55] Q34 relationship  kfr=0.15384615384615385 cb_kfr=0.0 verdict=SUPPORTED abst=False 9s
+[35/55] Q35 relationship  kfr=0.25 cb_kfr=0.0 verdict=PARTIALLY_SUPPORTED abst=False 20s
+[36/55] Q36 multi_hop     kfr=0.45454545454545453 cb_kfr=0.0 verdict=SUPPORTED abst=False 26s
+[37/55] Q37 multi_hop     kfr=0.2222222222222222 cb_kfr=0.0 verdict=PARTIALLY_SUPPORTED abst=False 18s
+[38/55] Q38 multi_hop     kfr=0.0 cb_kfr=0.0 verdict=ABSTAINED abst=True 11s
+[39/55] Q39 multi_hop     kfr=0.23076923076923078 cb_kfr=0.5384615384615384 verdict=UNSUPPORTED abst=False 19s
+[40/55] Q40 multi_hop     kfr=0.2727272727272727 cb_kfr=0.0 verdict=SUPPORTED abst=False 15s
+[41/55] Q41 multi_hop     kfr=0.2 cb_kfr=0.13333333333333333 verdict=SUPPORTED abst=False 18s
+[42/55] Q42 multi_hop     kfr=0.6 cb_kfr=0.4 verdict=UNSUPPORTED abst=False 15s
+[43/55] Q43 multi_hop     kfr=0.2727272727272727 cb_kfr=0.0 verdict=UNSUPPORTED abst=False 12s
+[44/55] Q44 contradiction kfr=0.3333333333333333 cb_kfr=0.0 verdict=SUPPORTED abst=False 11s
+[45/55] Q45 contradiction kfr=0.25 cb_kfr=0.0 verdict=SUPPORTED abst=False 27s
+[46/55] Q47 contradiction kfr=0.16666666666666666 cb_kfr=0.0 verdict=CONTRADICTED abst=False 18s
+[47/55] Q48 contradiction kfr=0.125 cb_kfr=0.125 verdict=SUPPORTED abst=False 24s
+[48/55] Q49 contradiction kfr=0.3333333333333333 cb_kfr=0.0 verdict=SUPPORTED abst=False 24s
+[49/55] Q50 contradiction kfr=0.0 cb_kfr=0.0 verdict=UNSUPPORTED abst=False 13s
+[50/55] Q51 unanswerable  kfr=None cb_kfr=None verdict=UNSUPPORTED abst=False 12s
+[51/55] Q52 unanswerable  kfr=None cb_kfr=None verdict=UNSUPPORTED abst=False 17s
+[52/55] Q53 unanswerable  kfr=None cb_kfr=None verdict=SUPPORTED abst=False 11s
+[53/55] Q54 unanswerable  kfr=None cb_kfr=None verdict=ABSTAINED abst=True 11s
+[54/55] Q55 unanswerable  kfr=None cb_kfr=None verdict=SUPPORTED abst=False 21s
+[55/55] Q57 unanswerable  kfr=None cb_kfr=None verdict=UNSUPPORTED abst=False 10s
+{
+ "tag": "main",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "context_words": 900,
+ "n": 55,
+ "system": {
+  "key_fact_recall": 0.399,
+  "semantic_sim": 0.535,
+  "abstain_on_unanswerable": 0.167,
+  "false_abstain_on_answerable": 0.041,
+  "citation_precision": 0.5,
+  "avg_prompt_tokens": 1103.4,
+  "avg_total_s": 14.013,
+  "avg_generation_s": 9.329,
+  "avg_retrieval_s": 1.494,
+  "avg_verification_s": 2.005
+ },
+ "by_type": {
+  "exact": {
+   "kfr": 0.72,
+   "abstained": 0.0
+  },
+  "semantic": {
+   "kfr": 0.186,
+   "abstained": 0.111
+  },
+  "temporal": {
+   "kfr": 0.566,
+   "abstained": 0.0
+  },
+  "relationship": {
+   "kfr": 0.353,
+   "abstained": 0.0
+  },
+  "multi_hop": {
+   "kfr": 0.282,
+   "abstained": 0.125
+  },
+  "contradiction": {
+   "kfr": 0.201,
+   "abstained": 0.0
+  },
+  "unanswerable": {
+   "kfr": null,
+   "abstained": 0.167
+  }
+ },
+ "closed_book": {
+  "key_fact_recall": 0.08,
+  "semantic_sim": 0.217,
+  "abstain_on_unanswerable": 0.167,
+  "false_abstain_on_answerable": 0.531
+ },
+ "verifier_vs_quality": {
+  "SUPPORTED": {
+   "n": 19,
+   "mean_kfr": 0.378
+  },
+  "PARTIALLY_SUPPORTED": {
+   "n": 3,
+   "mean_kfr": 0.269
+  },
+  "UNSUPPORTED": {
+   "n": 13,
+   "mean_kfr": 0.418
+  },
+  "CONTRADICTED": {
+   "n": 12,
+   "mean_kfr": 0.508
+  },
+  "ABSTAINED": {
+   "n": 2,
+   "mean_kfr": 0.0
+  }
+ }
+}
+saved D:\nlp\exam_project\results\answers_main.json
+=== END scripts/eval_answers.py exit=0 20:33
+=== START scripts/eval_answers.py --limit 14 --context 300 --tag ctx300 --no-closed-book 20:33
+[1/14] Q01 exact         kfr=0.6666666666666666 cb_kfr=None verdict=UNSUPPORTED abst=False 19s
+[2/14] Q02 exact         kfr=0.5 cb_kfr=None verdict=SUPPORTED abst=False 9s
+[3/14] Q10 semantic      kfr=0.0 cb_kfr=None verdict=UNSUPPORTED abst=False 10s
+[4/14] Q11 semantic      kfr=0.0 cb_kfr=None verdict=CONTRADICTED abst=False 9s
+[5/14] Q19 temporal      kfr=1.0 cb_kfr=None verdict=UNSUPPORTED abst=False 9s
+[6/14] Q20 temporal      kfr=0.5 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 28s
+[7/14] Q28 relationship  kfr=0.25 cb_kfr=None verdict=CONTRADICTED abst=False 30s
+[8/14] Q29 relationship  kfr=0.2 cb_kfr=None verdict=SUPPORTED abst=False 6s
+[9/14] Q36 multi_hop     kfr=0.2727272727272727 cb_kfr=None verdict=CONTRADICTED abst=False 23s
+[10/14] Q37 multi_hop     kfr=0.2222222222222222 cb_kfr=None verdict=UNSUPPORTED abst=False 11s
+[11/14] Q44 contradiction kfr=1.0 cb_kfr=None verdict=SUPPORTED abst=False 11s
+[12/14] Q45 contradiction kfr=0.25 cb_kfr=None verdict=UNSUPPORTED abst=False 16s
+[13/14] Q51 unanswerable  kfr=None cb_kfr=None verdict=CONTRADICTED abst=False 9s
+[14/14] Q52 unanswerable  kfr=None cb_kfr=None verdict=UNSUPPORTED abst=False 10s
+{
+ "tag": "ctx300",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "context_words": 300,
+ "n": 14,
+ "system": {
+  "key_fact_recall": 0.405,
+  "semantic_sim": 0.561,
+  "abstain_on_unanswerable": 0.0,
+  "false_abstain_on_answerable": 0.0,
+  "citation_precision": null,
+  "avg_prompt_tokens": 570.214,
+  "avg_total_s": 14.3,
+  "avg_generation_s": 8.344,
+  "avg_retrieval_s": 1.606,
+  "avg_verification_s": 3.194
+ },
+ "by_type": {
+  "exact": {
+   "kfr": 0.583,
+   "abstained": 0.0
+  },
+  "semantic": {
+   "kfr": 0.0,
+   "abstained": 0.0
+  },
+  "temporal": {
+   "kfr": 0.75,
+   "abstained": 0.0
+  },
+  "relationship": {
+   "kfr": 0.225,
+   "abstained": 0.0
+  },
+  "multi_hop": {
+   "kfr": 0.247,
+   "abstained": 0.0
+  },
+  "contradiction": {
+   "kfr": 0.625,
+   "abstained": 0.0
+  },
+  "unanswerable": {
+   "kfr": null,
+   "abstained": 0.0
+  }
+ },
+ "verifier_vs_quality": {
+  "SUPPORTED": {
+   "n": 3,
+   "mean_kfr": 0.567
+  },
+  "PARTIALLY_SUPPORTED": {
+   "n": 1,
+   "mean_kfr": 0.5
+  },
+  "UNSUPPORTED": {
+   "n": 5,
+   "mean_kfr": 0.428
+  },
+  "CONTRADICTED": {
+   "n": 3,
+   "mean_kfr": 0.174
+  }
+ }
+}
+saved D:\nlp\exam_project\results\answers_ctx300.json
+=== END scripts/eval_answers.py --limit 14 --context 300 --tag ctx300 --no-closed-book exit=0 20:37
+=== START scripts/eval_answers.py --limit 14 --model Qwen/Qwen2.5-1.5B-Instruct --tag qwen15 --no-closed-book 20:37
+[1/14] Q01 exact         kfr=0.5 cb_kfr=None verdict=SUPPORTED abst=False 44s
+[2/14] Q02 exact         kfr=0.5 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 37s
+[3/14] Q10 semantic      kfr=0.3 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 45s
+[4/14] Q11 semantic      kfr=0.0 cb_kfr=None verdict=ABSTAINED abst=True 22s
+[5/14] Q19 temporal      kfr=1.0 cb_kfr=None verdict=UNSUPPORTED abst=False 55s
+[6/14] Q20 temporal      kfr=0.5 cb_kfr=None verdict=CONTRADICTED abst=False 59s
+[7/14] Q28 relationship  kfr=0.25 cb_kfr=None verdict=SUPPORTED abst=False 22s
+[8/14] Q29 relationship  kfr=0.6 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 49s
+[9/14] Q36 multi_hop     kfr=0.45454545454545453 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 64s
+[10/14] Q37 multi_hop     kfr=0.4444444444444444 cb_kfr=None verdict=UNSUPPORTED abst=False 76s
+[11/14] Q44 contradiction kfr=0.3333333333333333 cb_kfr=None verdict=UNSUPPORTED abst=False 34s
+[12/14] Q45 contradiction kfr=0.08333333333333333 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 47s
+[13/14] Q51 unanswerable  kfr=None cb_kfr=None verdict=ABSTAINED abst=True 22s
+[14/14] Q52 unanswerable  kfr=None cb_kfr=None verdict=ABSTAINED abst=True 22s
+{
+ "tag": "qwen15",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "context_words": 900,
+ "n": 14,
+ "system": {
+  "key_fact_recall": 0.414,
+  "semantic_sim": 0.591,
+  "abstain_on_unanswerable": 1.0,
+  "false_abstain_on_answerable": 0.083,
+  "citation_precision": 0.917,
+  "avg_prompt_tokens": 1023.357,
+  "avg_total_s": 42.671,
+  "avg_generation_s": 35.441,
+  "avg_retrieval_s": 2.051,
+  "avg_verification_s": 4.023
+ },
+ "by_type": {
+  "exact": {
+   "kfr": 0.5,
+   "abstained": 0.0
+  },
+  "semantic": {
+   "kfr": 0.15,
+   "abstained": 0.5
+  },
+  "temporal": {
+   "kfr": 0.75,
+   "abstained": 0.0
+  },
+  "relationship": {
+   "kfr": 0.425,
+   "abstained": 0.0
+  },
+  "multi_hop": {
+   "kfr": 0.449,
+   "abstained": 0.0
+  },
+  "contradiction": {
+   "kfr": 0.208,
+   "abstained": 0.0
+  },
+  "unanswerable": {
+   "kfr": null,
+   "abstained": 1.0
+  }
+ },
+ "verifier_vs_quality": {
+  "SUPPORTED": {
+   "n": 2,
+   "mean_kfr": 0.375
+  },
+  "PARTIALLY_SUPPORTED": {
+   "n": 5,
+   "mean_kfr": 0.388
+  },
+  "UNSUPPORTED": {
+   "n": 3,
+   "mean_kfr": 0.593
+  },
+  "CONTRADICTED": {
+   "n": 1,
+   "mean_kfr": 0.5
+  },
+  "ABSTAINED": {
+   "n": 1,
+   "mean_kfr": 0.0
+  }
+ }
+}
+saved D:\nlp\exam_project\results\answers_qwen15.json
+=== END scripts/eval_answers.py --limit 14 --model Qwen/Qwen2.5-1.5B-Instruct --tag qwen15 --no-closed-book exit=0 20:47
+=== START scripts/analyse_answers.py 20:47
+ctx300 {'n': 14, 'kfr_all_answerable': 0.405, 'semantic_sim': 0.561, 'llm_abstain_unanswerable': 0.0, 'system_abstain_unanswerable': 0.5, 'system_abstain_answerable': 0.417, 'kfr_shown': 0.389, 'n_shown': 7, 'kfr_withheld': 0.428, 'n_withheld': 5, 'avg_generation_s': 8.344, 'avg_total_s': 14.3, 'avg_prompt_tokens': 570.214}
+main {'n': 55, 'kfr_all_answerable': 0.399, 'semantic_sim': 0.535, 'llm_abstain_unanswerable': 0.167, 'system_abstain_unanswerable': 0.667, 'system_abstain_answerable': 0.306, 'kfr_shown': 0.414, 'n_shown': 34, 'kfr_withheld': 0.362, 'n_withheld': 15, 'avg_generation_s': 9.329, 'avg_total_s': 14.013, 'avg_prompt_tokens': 1103.4}
+qwen15 {'n': 14, 'kfr_all_answerable': 0.414, 'semantic_sim': 0.591, 'llm_abstain_unanswerable': 1.0, 'system_abstain_unanswerable': 1.0, 'system_abstain_answerable': 0.333, 'kfr_shown': 0.398, 'n_shown': 8, 'kfr_withheld': 0.444, 'n_withheld': 4, 'avg_generation_s': 35.441, 'avg_total_s': 42.671, 'avg_prompt_tokens': 1023.357}
+main_subset14 {'n': 14, 'kfr_all_answerable': 0.365, 'semantic_sim': 0.545, 'llm_abstain_unanswerable': 0.0, 'system_abstain_unanswerable': 1.0, 'system_abstain_answerable': 0.333, 'kfr_shown': 0.255, 'n_shown': 8, 'kfr_withheld': 0.583, 'n_withheld': 4, 'avg_generation_s': 10.721, 'avg_total_s': 16.65, 'avg_prompt_tokens': 1023.357}
+=== END scripts/analyse_answers.py exit=0 20:47
+=== ALL DONE 20:47

@@ -1,0 +1,28 @@
+# Virtual environment (recreate with: pip install -r requirements.txt)
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large model weights (>100 MB, exceed GitHub's file limit)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.streamlit/secrets.toml

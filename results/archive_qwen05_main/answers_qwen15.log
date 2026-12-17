@@ -1,0 +1,82 @@
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+[1/14] Q01 exact         kfr=0.5 cb_kfr=None verdict=SUPPORTED abst=False 256s
+[2/14] Q02 exact         kfr=0.5 cb_kfr=None verdict=SUPPORTED abst=False 36s
+[3/14] Q10 semantic      kfr=0.3 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 73s
+[4/14] Q11 semantic      kfr=0.36363636363636365 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 63s
+[5/14] Q19 temporal      kfr=1.0 cb_kfr=None verdict=UNSUPPORTED abst=False 88s
+[6/14] Q20 temporal      kfr=0.5 cb_kfr=None verdict=CONTRADICTED abst=False 95s
+[7/14] Q28 relationship  kfr=0.25 cb_kfr=None verdict=SUPPORTED abst=False 33s
+[8/14] Q29 relationship  kfr=0.6 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 50s
+[9/14] Q36 multi_hop     kfr=0.4 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 87s
+[10/14] Q37 multi_hop     kfr=0.4444444444444444 cb_kfr=None verdict=UNSUPPORTED abst=False 108s
+[11/14] Q44 contradiction kfr=0.3333333333333333 cb_kfr=None verdict=UNSUPPORTED abst=False 57s
+[12/14] Q45 contradiction kfr=0.08333333333333333 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 78s
+[13/14] Q51 unanswerable  kfr=None cb_kfr=None verdict=ABSTAINED abst=True 33s
+[14/14] Q52 unanswerable  kfr=None cb_kfr=None verdict=ABSTAINED abst=True 35s
+{
+ "tag": "qwen15",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "context_words": 900,
+ "n": 14,
+ "system": {
+  "key_fact_recall": 0.44,
+  "semantic_sim": 0.573,
+  "abstain_on_unanswerable": 1.0,
+  "false_abstain_on_answerable": 0.0,
+  "citation_precision": 0.889,
+  "avg_prompt_tokens": 1031.714,
+  "avg_total_s": 78.071,
+  "avg_generation_s": 67.192,
+  "avg_retrieval_s": 2.22,
+  "avg_verification_s": 6.581
+ },
+ "by_type": {
+  "exact": {
+   "kfr": 0.5,
+   "abstained": 0.0
+  },
+  "semantic": {
+   "kfr": 0.332,
+   "abstained": 0.0
+  },
+  "temporal": {
+   "kfr": 0.75,
+   "abstained": 0.0
+  },
+  "relationship": {
+   "kfr": 0.425,
+   "abstained": 0.0
+  },
+  "multi_hop": {
+   "kfr": 0.422,
+   "abstained": 0.0
+  },
+  "contradiction": {
+   "kfr": 0.208,
+   "abstained": 0.0
+  },
+  "unanswerable": {
+   "kfr": null,
+   "abstained": 1.0
+  }
+ },
+ "verifier_vs_quality": {
+  "SUPPORTED": {
+   "n": 3,
+   "mean_kfr": 0.417
+  },
+  "PARTIALLY_SUPPORTED": {
+   "n": 5,
+   "mean_kfr": 0.349
+  },
+  "UNSUPPORTED": {
+   "n": 3,
+   "mean_kfr": 0.593
+  },
+  "CONTRADICTED": {
+   "n": 1,
+   "mean_kfr": 0.5
+  }
+ }
+}
+saved D:\nlp\exam_project\results\answers_qwen15.json

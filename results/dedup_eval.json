@@ -1,0 +1,296 @@
+{
+ "n_pairs": 5356,
+ "n_gold": 17,
+ "results": [
+  {
+   "measure": "containment",
+   "threshold": 0.4,
+   "entity_guard": 0.5,
+   "precision": 0.81,
+   "recall": 1.0,
+   "f1": 0.895,
+   "tp": 17,
+   "fp": 4,
+   "fn": 0
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.5,
+   "entity_guard": 0.5,
+   "precision": 0.933,
+   "recall": 0.824,
+   "f1": 0.875,
+   "tp": 14,
+   "fp": 1,
+   "fn": 3
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.6,
+   "entity_guard": 0.5,
+   "precision": 1.0,
+   "recall": 0.765,
+   "f1": 0.867,
+   "tp": 13,
+   "fp": 0,
+   "fn": 4
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.7,
+   "entity_guard": 0.5,
+   "precision": 1.0,
+   "recall": 0.706,
+   "f1": 0.828,
+   "tp": 12,
+   "fp": 0,
+   "fn": 5
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.3,
+   "entity_guard": 0.5,
+   "precision": 0.63,
+   "recall": 1.0,
+   "f1": 0.773,
+   "tp": 17,
+   "fp": 10,
+   "fn": 0
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.8,
+   "entity_guard": 0.5,
+   "precision": 1.0,
+   "recall": 0.529,
+   "f1": 0.692,
+   "tp": 9,
+   "fp": 0,
+   "fn": 8
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.8,
+   "entity_guard": 0.0,
+   "precision": 0.6,
+   "recall": 0.529,
+   "f1": 0.562,
+   "tp": 9,
+   "fp": 6,
+   "fn": 8
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.7,
+   "entity_guard": 0.0,
+   "precision": 0.279,
+   "recall": 0.706,
+   "f1": 0.4,
+   "tp": 12,
+   "fp": 31,
+   "fn": 5
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.3,
+   "entity_guard": 0.5,
+   "precision": 0.8,
+   "recall": 0.235,
+   "f1": 0.364,
+   "tp": 4,
+   "fp": 1,
+   "fn": 13
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.6,
+   "entity_guard": 0.0,
+   "precision": 0.188,
+   "recall": 0.765,
+   "f1": 0.302,
+   "tp": 13,
+   "fp": 56,
+   "fn": 4
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.4,
+   "entity_guard": 0.5,
+   "precision": 1.0,
+   "recall": 0.176,
+   "f1": 0.3,
+   "tp": 3,
+   "fp": 0,
+   "fn": 14
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.5,
+   "entity_guard": 0.5,
+   "precision": 1.0,
+   "recall": 0.176,
+   "f1": 0.3,
+   "tp": 3,
+   "fp": 0,
+   "fn": 14
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.6,
+   "entity_guard": 0.5,
+   "precision": 1.0,
+   "recall": 0.176,
+   "f1": 0.3,
+   "tp": 3,
+   "fp": 0,
+   "fn": 14
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.5,
+   "entity_guard": 0.0,
+   "precision": 0.152,
+   "recall": 0.824,
+   "f1": 0.257,
+   "tp": 14,
+   "fp": 78,
+   "fn": 3
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.4,
+   "entity_guard": 0.0,
+   "precision": 0.139,
+   "recall": 1.0,
+   "f1": 0.245,
+   "tp": 17,
+   "fp": 105,
+   "fn": 0
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.7,
+   "entity_guard": 0.0,
+   "precision": 1.0,
+   "recall": 0.118,
+   "f1": 0.211,
+   "tp": 2,
+   "fp": 0,
+   "fn": 15
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.7,
+   "entity_guard": 0.5,
+   "precision": 1.0,
+   "recall": 0.118,
+   "f1": 0.211,
+   "tp": 2,
+   "fp": 0,
+   "fn": 15
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.8,
+   "entity_guard": 0.0,
+   "precision": 1.0,
+   "recall": 0.118,
+   "f1": 0.211,
+   "tp": 2,
+   "fp": 0,
+   "fn": 15
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.8,
+   "entity_guard": 0.5,
+   "precision": 1.0,
+   "recall": 0.118,
+   "f1": 0.211,
+   "tp": 2,
+   "fp": 0,
+   "fn": 15
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.6,
+   "entity_guard": 0.0,
+   "precision": 0.176,
+   "recall": 0.176,
+   "f1": 0.176,
+   "tp": 3,
+   "fp": 14,
+   "fn": 14
+  },
+  {
+   "measure": "containment",
+   "threshold": 0.3,
+   "entity_guard": 0.0,
+   "precision": 0.092,
+   "recall": 1.0,
+   "f1": 0.169,
+   "tp": 17,
+   "fp": 167,
+   "fn": 0
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.5,
+   "entity_guard": 0.0,
+   "precision": 0.083,
+   "recall": 0.176,
+   "f1": 0.113,
+   "tp": 3,
+   "fp": 33,
+   "fn": 14
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.3,
+   "entity_guard": 0.0,
+   "precision": 0.068,
+   "recall": 0.235,
+   "f1": 0.105,
+   "tp": 4,
+   "fp": 55,
+   "fn": 13
+  },
+  {
+   "measure": "jaccard",
+   "threshold": 0.4,
+   "entity_guard": 0.0,
+   "precision": 0.068,
+   "recall": 0.176,
+   "f1": 0.098,
+   "tp": 3,
+   "fp": 41,
+   "fn": 14
+  }
+ ],
+ "best_errors": [
+  [
+   "D02_EC_IP-23-3777",
+   "D02_EC_IP-22-7835",
+   0.46,
+   false
+  ],
+  [
+   "D02_EC_IP-23-2146",
+   "D02_EC_IP-22-7835",
+   0.57,
+   false
+  ],
+  [
+   "D04_EC_IP-23-5778",
+   "D04_EC_IP-23-4082",
+   0.47,
+   false
+  ],
+  [
+   "D05_EC_IP-23-5990",
+   "D05_EC_IP-23-3702",
+   0.43,
+   false
+  ]
+ ]
+}

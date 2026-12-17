@@ -1,0 +1,19 @@
+# Python 3.11 (tested on Windows, CPU only)
+# Install:  python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+#           python -m spacy download en_core_web_sm
+torch==2.5.1
+transformers==4.46.3
+sentence-transformers==3.3.1
+scikit-learn==1.5.2
+numpy==1.26.4
+pandas==2.2.3
+faiss-cpu==1.9.0.post1
+spacy==3.8.2
+nltk==3.9.1
+pypdf==5.1.0
+beautifulsoup4==4.12.3
+requests==2.32.3
+streamlit==1.68.0         # user interface (streamlit_app.py)
+pyarrow==17.0.0           # streamlit dependency; newer pyarrow needs NumPy 2, we use NumPy 1.26
+accelerate==1.2.1
+matplotlib==3.9.3         # training curve (scripts/plot_training.py)

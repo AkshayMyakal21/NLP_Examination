@@ -1,0 +1,229 @@
+{
+ "training": {
+  "history": [
+   {
+    "epoch": 1,
+    "train_loss": 1.9515817340682535,
+    "val_loss": 1.7305669980262643,
+    "val_acc": 0.373134328358209
+   },
+   {
+    "epoch": 2,
+    "train_loss": 1.597269776989432,
+    "val_loss": 1.393641372225178,
+    "val_acc": 0.5970149253731343
+   },
+   {
+    "epoch": 3,
+    "train_loss": 1.2119980524567997,
+    "val_loss": 0.989721209255617,
+    "val_acc": 0.8059701492537313
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.7842546333284939,
+    "val_loss": 0.6022421499686454,
+    "val_acc": 0.9402985074626866
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.4495270063771921,
+    "val_loss": 0.3385674915651777,
+    "val_acc": 0.9552238805970149
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.22466151372474782,
+    "val_loss": 0.16891375417584803,
+    "val_acc": 0.9850746268656716
+   },
+   {
+    "epoch": 7,
+    "train_loss": 0.11481682824737885,
+    "val_loss": 0.10066187387304519,
+    "val_acc": 1.0
+   },
+   {
+    "epoch": 8,
+    "train_loss": 0.07081386720871224,
+    "val_loss": 0.07015960388330382,
+    "val_acc": 1.0
+   },
+   {
+    "epoch": 9,
+    "train_loss": 0.05142397608827142,
+    "val_loss": 0.06185101528665913,
+    "val_acc": 0.9850746268656716
+   },
+   {
+    "epoch": 10,
+    "train_loss": 0.046534286373678374,
+    "val_loss": 0.05728792429748756,
+    "val_acc": 1.0
+   }
+  ],
+  "best_val_acc": 1.0,
+  "train_seconds": 751.7691249847412,
+  "params": {
+   "epochs": 10,
+   "lr": 2e-05,
+   "batch_size": 8,
+   "max_len": 64,
+   "freeze_layers": 0,
+   "base_model": "bert-base-uncased",
+   "trainable_params": 109487623
+  }
+ },
+ "eval_queries": {
+  "rules": {
+   "accuracy": 0.759,
+   "macro_f1": 0.761
+  },
+  "tfidf_lr": {
+   "accuracy": 0.655,
+   "macro_f1": 0.648
+  },
+  "bert": {
+   "accuracy": 0.672,
+   "macro_f1": 0.642
+  },
+  "bert_errors": [
+   [
+    "What did the European Commission send to Broadcom in April 2023?",
+    "exact",
+    "unanswerable"
+   ],
+   [
+    "What was the purchase price of USD 68.7 billion for?",
+    "exact",
+    "unanswerable"
+   ],
+   [
+    "Which deal had undertakings in lieu of reference accepted on 13 October 2023?",
+    "exact",
+    "temporal"
+   ],
+   [
+    "What penalty did the CMA impose on Meta on 4 February 2022?",
+    "exact",
+    "temporal"
+   ],
+   [
+    "Which acquisition did the European Commission approve unconditionally in December 2021?",
+    "exact",
+    "temporal"
+   ],
+   [
+    "Which regulator said Amazon's partnership with Anthropic does not qualify for investigation?",
+    "exact",
+    "relationship"
+   ],
+   [
+    "What does ABK stand for in the CMA's Microsoft decision?",
+    "exact",
+    "unanswerable"
+   ],
+   [
+    "Which deals fell apart because the buyer walked away during a review?",
+    "semantic",
+    "relationship"
+   ],
+   [
+    "Did a regulator force Facebook to undo a purchase it had already completed?",
+    "semantic",
+    "contradiction"
+   ],
+   [
+    "Which approvals came with promises the buyer had to keep?",
+    "semantic",
+    "relationship"
+   ],
+   [
+    "Was the chip designer takeover by the graphics card company ever completed?",
+    "semantic",
+    "contradiction"
+   ],
+   [
+    "Which artificial intelligence partnerships did the UK authority look at?",
+    "semantic",
+    "relationship"
+   ],
+   [
+    "Did the design software merger raise problems in Britain?",
+    "semantic",
+    "contradiction"
+   ],
+   [
+    "What happened to the GIF platform in the end?",
+    "semantic",
+    "temporal"
+   ],
+   [
+    "Which regulator decided first on Microsoft/Nuance, the EC or the CMA?",
+    "temporal",
+    "relationship"
+   ],
+   [
+    "Did the EU and UK regulators approve Microsoft's acquisition of Activision on the same terms?",
+    "multi_hop",
+    "contradiction"
+   ],
+   [
+    "Which deals did the EC and the CMA treat differently?",
+    "multi_hop",
+    "temporal"
+   ],
+   [
+    "What is the outcome of the Synopsys/Ansys merger review?",
+    "unanswerable",
+    "temporal"
+   ],
+   [
+    "Did Amazon complete its acquisition of iRobot?",
+    "unanswerable",
+    "temporal"
+   ]
+  ]
+ },
+ "classmate": {
+  "rules": {
+   "accuracy": 0.607,
+   "macro_f1": 0.602
+  },
+  "tfidf_lr": {
+   "accuracy": 0.571,
+   "macro_f1": 0.55
+  },
+  "bert": {
+   "accuracy": 0.821,
+   "macro_f1": 0.805
+  },
+  "bert_errors": [
+   [
+    "What was the EU case number for the NVIDIA and Arm acquisition?",
+    "exact",
+    "unanswerable"
+   ],
+   [
+    "What percentage of VMware's shares did Broadcom plan to acquire?",
+    "exact",
+    "unanswerable"
+   ],
+   [
+    "What was the name of the UK regulator's investigation into the Amazon and iRobot deal?",
+    "exact",
+    "unanswerable"
+   ],
+   [
+    "The company that acquired Mellanox: what happened when it later tried to buy Arm?",
+    "multi_hop",
+    "temporal"
+   ],
+   [
+    "Which company will Amazon acquire next year?",
+    "unanswerable",
+    "relationship"
+   ]
+  ]
+ }
+}

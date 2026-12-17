@@ -1,0 +1,61 @@
+claim_id,claim,label,fact_id
+C01,The European Commission opened an in-depth investigation into Microsoft's acquisition of Activision Blizzard.,SUPPORTED,F001
+C02,The CMA blocked Microsoft's proposed purchase of Activision in April 2023.,SUPPORTED,F006
+C03,The European Commission approved the Activision Blizzard acquisition subject to commitments offered by Microsoft.,SUPPORTED,F002
+C04,The CMA cleared Broadcom's purchase of VMware after an in-depth Phase 2 investigation.,SUPPORTED,F017
+C05,The European Commission sent Broadcom a Statement of Objections about the VMware acquisition.,SUPPORTED,F013
+C06,NVIDIA abandoned its proposed acquisition of Arm.,SUPPORTED,F024
+C07,Adobe and Figma decided to terminate their merger agreement.,SUPPORTED,F032
+C08,The CMA cleared Amazon's acquisition of iRobot.,SUPPORTED,F035
+C09,The European Commission approved Microsoft's acquisition of Nuance without conditions.,SUPPORTED,F041
+C10,The approval of Google's acquisition of Fitbit was conditional on commitments.,SUPPORTED,F046
+C11,The CMA required Facebook to sell Giphy.,SUPPORTED,F054
+C12,Giphy was sold to Shutterstock.,SUPPORTED,F059
+C13,The CMA imposed a penalty of £1.5 million on Meta.,SUPPORTED,F055
+C14,The CMA decided that Amazon's partnership with Anthropic does not qualify for investigation.,SUPPORTED,F070
+C15,The CMA cleared Microsoft's hiring of former Inflection employees.,SUPPORTED,F068
+C16,The Broadcom and VMware deal is valued at $69 billion.,SUPPORTED,F018
+C17,Amazon agreed to acquire iRobot for $1.7 billion.,SUPPORTED,F036
+C18,The European Commission cleared the acquisition of Xilinx by AMD.,SUPPORTED,F062
+C19,The European Commission waived the commitments made by Meta for its acquisition of Kustomer.,SUPPORTED,F050
+C20,The CMA referred Adobe's acquisition of Figma for an in-depth investigation.,SUPPORTED,F027
+C21,The CMA cleared Microsoft's original acquisition of Activision in April 2023.,REFUTED,F006
+C22,The European Commission approved the Activision Blizzard acquisition unconditionally.,REFUTED,F002
+C23,The CMA blocked Broadcom's purchase of VMware.,REFUTED,F017
+C24,NVIDIA completed its acquisition of Arm.,REFUTED,F024
+C25,The European Commission cleared Adobe's acquisition of Figma.,REFUTED,F032
+C26,The CMA blocked Amazon's acquisition of iRobot.,REFUTED,F035
+C27,The European Commission prohibited Microsoft's acquisition of Nuance.,REFUTED,F041
+C28,Google's acquisition of Fitbit was approved without any commitments.,REFUTED,F046
+C29,The CMA allowed Facebook to keep Giphy.,REFUTED,F054
+C30,Giphy was sold to Getty Images.,REFUTED,F059
+C31,The CMA imposed a penalty of £15 million on Meta on 4 February 2022.,REFUTED,F055
+C32,The CMA opened a full phase 2 investigation into Amazon's partnership with Anthropic.,REFUTED,F070
+C33,The Broadcom and VMware deal is valued at $95 billion.,REFUTED,F018
+C34,Amazon agreed to acquire iRobot for $3 billion.,REFUTED,F036
+C35,The CMA blocked Microsoft's acquisition of Nuance.,REFUTED,F043
+C36,The European Commission opened its Activision investigation in 2021.,REFUTED,F001
+C37,Facebook acquired Giphy in 2022.,REFUTED,F051
+C38,The CMA cleared the acquisition of Juniper Networks by Cisco.,REFUTED,F065
+C39,Microsoft agreed to pay USD 90 billion for Activision Blizzard.,REFUTED,F007
+C40,The CMA cancelled its NVIDIA/Arm inquiry because it cleared the deal.,REFUTED,F024
+C41,The US FTC sued to block Microsoft's acquisition of Activision.,NOT_ENOUGH_INFO,
+C42,China's SAMR approved Broadcom's acquisition of VMware.,NOT_ENOUGH_INFO,
+C43,Microsoft paid $650 million to Inflection.,NOT_ENOUGH_INFO,
+C44,The CMA reviewed Google's acquisition of Fitbit.,NOT_ENOUGH_INFO,
+C45,Figma's chief executive opposed the regulators' decisions.,NOT_ENOUGH_INFO,
+C46,Amazon's share price fell after the iRobot investigation.,NOT_ENOUGH_INFO,
+C47,The Japanese competition authority cleared NVIDIA's acquisition of Mellanox.,NOT_ENOUGH_INFO,
+C48,Microsoft plans to acquire OpenAI outright in 2026.,NOT_ENOUGH_INFO,
+C49,HPE paid $14 billion for Juniper Networks.,NOT_ENOUGH_INFO,
+C50,Adobe paid Figma a termination fee of $1 billion.,NOT_ENOUGH_INFO,
+C51,Sony appealed the European Commission's Activision decision.,NOT_ENOUGH_INFO,
+C52,The CMA fined Broadcom for gun-jumping.,NOT_ENOUGH_INFO,
+C53,Meta appealed the CMA's Kustomer decision.,NOT_ENOUGH_INFO,
+C54,Anthropic's annual revenue exceeded $1 billion in 2024.,NOT_ENOUGH_INFO,
+C55,AMD closed the Xilinx acquisition in February 2022.,NOT_ENOUGH_INFO,
+C56,Shutterstock paid $53 million for Giphy.,NOT_ENOUGH_INFO,
+C57,The European Commission investigated Microsoft's partnership with OpenAI under merger rules.,NOT_ENOUGH_INFO,
+C58,NVIDIA paid $6.9 billion for Mellanox.,NOT_ENOUGH_INFO,
+C59,The Competition Appeal Tribunal overturned the CMA's Broadcom decision.,NOT_ENOUGH_INFO,
+C60,Google sold Fitbit's health data business after the merger.,NOT_ENOUGH_INFO,

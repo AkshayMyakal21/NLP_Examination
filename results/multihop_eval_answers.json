@@ -1,0 +1,594 @@
+{
+ "summary": {
+  "multi_hop": {
+   "single": 0.277,
+   "bigger_k": 0.478,
+   "iterative": 0.488,
+   "n": 8,
+   "avg_passages_iterative": 9.8
+  },
+  "contradiction": {
+   "single": 0.803,
+   "bigger_k": 0.911,
+   "iterative": 0.803,
+   "n": 6,
+   "avg_passages_iterative": 10.0
+  },
+  "all": {
+   "single": 0.503,
+   "bigger_k": 0.663,
+   "iterative": 0.623,
+   "n": 14,
+   "avg_passages_iterative": 9.9
+  },
+  "evidence_hop_removal": {
+   "n_queries_with_later_hops": 7,
+   "evidence_kfr_all_hops": 0.698,
+   "evidence_kfr_hop1_only": 0.509,
+   "queries_losing_facts": [
+    "Q36",
+    "Q40",
+    "Q41",
+    "Q42",
+    "Q43"
+   ]
+  },
+  "hop_removal": {
+   "n": 7,
+   "kfr_full": 0.222,
+   "kfr_hop_removed": 0.149
+  }
+ },
+ "rows": [
+  {
+   "qid": "Q36",
+   "type": "multi_hop",
+   "n_iterative": 11,
+   "n_rounds": 3,
+   "single": 0.2,
+   "bigger_k": 0.4,
+   "iterative": 0.4,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Which regulator blocked the takeover of the company that makes Call of Duty, and was that decision later changed?",
+     "new_docs": [
+      "D01_CMA_NEWS_cma-narrows-scope-of-concerns-in-microso",
+      "D01_CMA_NEWS_microsoft-activision-deal-prevented-to-p",
+      "D01_CMA_PDF_Microsoft_Activision_Overview_document"
+     ],
+     "intent": "multi_hop",
+     "gaps": [
+      "bridge_entity: Activision Blizzard"
+     ]
+    },
+    {
+     "round": 2,
+     "query": "Activision Blizzard regulator blocked takeover company makes duty",
+     "new_docs": [
+      "D01_EC_IP-22-6578",
+      "D01_EC_MEX-22-6729"
+     ],
+     "gaps_addressed": [
+      "bridge_entity: Activision Blizzard"
+     ],
+     "gaps": [
+      "bridge_entity: Microsoft"
+     ]
+    },
+    {
+     "round": 3,
+     "query": "Microsoft regulator blocked takeover company makes duty",
+     "new_docs": [
+      "D01_CMA_CASE_microsoft-slash-activision-blizzard-ex-c",
+      "D01_CMA_NEWS_new-microsoft-activision-deal-addresses-",
+      "D01_CMA_PDF_MS_A_Summary_of_Final_Decision"
+     ],
+     "gaps_addressed": [
+      "bridge_entity: Microsoft"
+     ],
+     "gaps": [
+      "bridge_entity: Sony"
+     ]
+    }
+   ],
+   "evidence_kfr_all_hops": 0.6363636363636364,
+   "evidence_kfr_hop1_only": 0.36363636363636365,
+   "evidence_kfr_single": 0.36363636363636365,
+   "answer_full": "The UK Competition and Markets Authority (CMA) initially blocked Microsoft's acquisition of Activision due to concerns over competition in cloud gaming in the UK. Later, after the original deal was blocked, Microsoft submitted a revised transaction where they would not acquire the cloud gaming rights directly but rather sell them to Ubisoft. This change allowed the deal to proceed without blocking it again.",
+   "answer_hop_removed": "The UK Competition and Markets Authority (CMA) initially approved the acquisition but later withdrew its approval due to concerns over potential anticompetitive effects. The decision was later reconsidered and ultimately upheld, concluding that the deal may not significantly lessen competition in console gaming services in the UK.",
+   "kfr_full": 0.45454545454545453,
+   "kfr_hop_removed": 0.18181818181818182
+  },
+  {
+   "qid": "Q37",
+   "type": "multi_hop",
+   "n_iterative": 11,
+   "n_rounds": 3,
+   "single": 0.3333333333333333,
+   "bigger_k": 0.6666666666666666,
+   "iterative": 0.6666666666666666,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "The company that bought Mellanox later tried to buy which chip designer, and what happened?",
+     "new_docs": [
+      "D03_CMA_NEWS_cma-to-investigate-nvidia-s-takeover-of-",
+      "D03_EC_IP-21-5624",
+      "D12_EC_MEX-19-6840"
+     ],
+     "intent": "multi_hop",
+     "gaps": [
+      "bridge_entity: NVIDIA"
+     ]
+    },
+    {
+     "round": 2,
+     "query": "NVIDIA company bought later tried buy chip",
+     "new_docs": [
+      "D03_CMA_NEWS_nvidia-abandons-takeover-of-arm-during-c",
+      "D03_EC_IP-21-5624"
+     ],
+     "gaps_addressed": [
+      "bridge_entity: NVIDIA"
+     ],
+     "gaps": [
+      "bridge_entity: Arm"
+     ]
+    },
+    {
+     "round": 3,
+     "query": "Arm company bought later tried buy chip",
+     "new_docs": [
+      "D03_CMA_NEWS_cma-finds-competition-concerns-with-nvid",
+      "D03_EC_IP-21-5624"
+     ],
+     "gaps_addressed": [
+      "bridge_entity: Arm"
+     ],
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 0.5555555555555556,
+   "evidence_kfr_hop1_only": 0.5555555555555556,
+   "evidence_kfr_single": 0.5555555555555556,
+   "answer_full": "The company that bought Mellanox later tried to buy Arm Limited. However, the acquisition of Arm by NVIDIA was cleared by the European Commission. The UK Competition and Markets Authority (CMA) conducted an in-depth investigation into the potential anticompetitive effects of the deal between NVIDIA and Arm. The CMA found that an in-depth investigation was warranted due to concerns that the merged entity might restrict access to Arm's intellectual property, which is crucial for producing semiconductor chips and related products.",
+   "answer_hop_removed": "The company that bought Mellanox later tried to buy Arm Limited. However, the specific outcome is not provided in the given context.",
+   "kfr_full": 0.4444444444444444,
+   "kfr_hop_removed": 0.2222222222222222
+  },
+  {
+   "qid": "Q38",
+   "type": "multi_hop",
+   "n_iterative": 10,
+   "n_rounds": 1,
+   "single": 0.4,
+   "bigger_k": 0.6,
+   "iterative": 0.4,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Did the EU and UK regulators approve Microsoft's acquisition of Activision on the same terms?",
+     "new_docs": [
+      "D01_CMA_NEWS_microsoft-activision-deal-could-harm-uk-",
+      "D01_CMA_PDF_Microsoft_Activision_Overview_document",
+      "D01_EC_IP-22-6578",
+      "D01_EC_IP-23-2705",
+      "D01_EC_MEX-22-6729",
+      "D01_EC_MEX-23-2784"
+     ],
+     "intent": "contradiction",
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 0.38461538461538464,
+   "evidence_kfr_hop1_only": 0.38461538461538464,
+   "evidence_kfr_single": 0.38461538461538464
+  },
+  {
+   "qid": "Q39",
+   "type": "multi_hop",
+   "n_iterative": 11,
+   "n_rounds": 3,
+   "single": 0.0,
+   "bigger_k": 0.25,
+   "iterative": 0.25,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "For the deal the CMA cleared after a phase 2 investigation in August 2023, what did the European Commission decide?",
+     "new_docs": [
+      "D01_CMA_CASE_microsoft-slash-activision-blizzard-ex-c",
+      "D01_CMA_NEWS_microsoft-activision-deal-could-harm-uk-",
+      "D01_CMA_PDF_Decision_to_refer",
+      "D01_CMA_PDF_Notification_of_commencement_for_MS_A",
+      "D02_CMA_CASE_broadcom-slash-vmware-merger-inquiry"
+     ],
+     "intent": "multi_hop",
+     "gaps": [
+      "bridge_entity: Microsoft"
+     ]
+    },
+    {
+     "round": 2,
+     "query": "Microsoft deal cma cleared phase 2 investigation",
+     "new_docs": [
+      "D01_CMA_NEWS_microsoft-activision-deal-could-lead-to-",
+      "D01_CMA_PDF_Microsoft_Activision_Summary_phase_1_dec",
+      "D02_CMA_NEWS_cma-clears-broadcom-s-deal-to-buy-vmware"
+     ],
+     "gaps_addressed": [
+      "bridge_entity: Microsoft"
+     ],
+     "gaps": [
+      "bridge_entity: Activision Blizzard"
+     ]
+    },
+    {
+     "round": 3,
+     "query": "Activision Blizzard deal cma cleared phase 2 investigation",
+     "new_docs": [
+      "D01_CMA_CASE_microsoft-slash-activision-blizzard-merg",
+      "D01_CMA_NEWS_microsoft-activision-deal-could-lead-to-",
+      "D01_CMA_NEWS_new-microsoft-activision-deal-addresses-"
+     ],
+     "gaps_addressed": [
+      "bridge_entity: Activision Blizzard"
+     ],
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 1.0,
+   "evidence_kfr_hop1_only": 1.0,
+   "evidence_kfr_single": 1.0,
+   "answer_full": "I don't know.",
+   "answer_hop_removed": "I don't know.",
+   "kfr_full": 0.0,
+   "kfr_hop_removed": 0.0
+  },
+  {
+   "qid": "Q40",
+   "type": "multi_hop",
+   "n_iterative": 8,
+   "n_rounds": 2,
+   "single": 0.5,
+   "bigger_k": 0.5,
+   "iterative": 0.5,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Which buyer of Nuance also had an AI partnership examined by the CMA, and what was the outcome?",
+     "new_docs": [
+      "D06_CMA_PDF_Microsoft_Nuance_Decision_Summary_",
+      "D06_EC_IP-21-7067",
+      "D06_EC_MEX-21-7083",
+      "D15_CMA_PDF_1_MS_OAI_Summary"
+     ],
+     "intent": "multi_hop",
+     "gaps": [
+      "bridge_entity: Microsoft"
+     ]
+    },
+    {
+     "round": 2,
+     "query": "Microsoft buyer ai partnership examined cma outcome",
+     "new_docs": [
+      "D15_CMA_NEWS_cma-seeks-views-on-microsofts-partnershi"
+     ],
+     "gaps_addressed": [
+      "bridge_entity: Microsoft"
+     ],
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 0.7272727272727273,
+   "evidence_kfr_hop1_only": 0.45454545454545453,
+   "evidence_kfr_single": 0.45454545454545453,
+   "answer_full": "The buyer of Nuance, Microsoft, had an AI partnership examined by the CMA. The outcome was that the CMA did not find a relevant merger situation due to the complexity of the AI sector being rapidly evolving.",
+   "answer_hop_removed": "The buyer of Nuance, Microsoft, had an AI partnership examined by the CMA. The CMA found that the Partnership did not qualify as a relevant merger situation because the AI sector is still rapidly evolving.",
+   "kfr_full": 0.18181818181818182,
+   "kfr_hop_removed": 0.18181818181818182
+  },
+  {
+   "qid": "Q41",
+   "type": "multi_hop",
+   "n_iterative": 11,
+   "n_rounds": 2,
+   "single": 0.2857142857142857,
+   "bigger_k": 0.5714285714285714,
+   "iterative": 0.8571428571428571,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "The CMA ordered Facebook to sell Giphy; how did regulators treat Facebook's purchase of Kustomer?",
+     "new_docs": [
+      "D09_CMA_CASE_facebook-inc-giphy-inc-merger-inquiry",
+      "D09_CMA_NEWS_cma-directs-facebook-to-sell-giphy",
+      "D09_CMA_NEWS_facebook-s-purchase-of-giphy-raises-comp",
+      "D09_CMA_PDF_Facebook_GIPHY_Remittal_Summary_"
+     ],
+     "intent": "multi_hop",
+     "gaps": [
+      "missing_company: Kustomer",
+      "missing_regulator: European Commission"
+     ]
+    },
+    {
+     "round": 2,
+     "query": "Kustomer cma ordered sell did regulators treat | The CMA ordered Facebook to sell Giphy; how did regulators treat Facebook's purchase of Kustomer?",
+     "new_docs": [
+      "D08_CMA_CASE_facebook-inc-dot-slash-kustomer-inc",
+      "D08_CMA_PDF_Facebook_Kustomer_Summary_of_Phase_1_Dec",
+      "D08_EC_IP-22-652",
+      "D08_EC_MEX-22-670"
+     ],
+     "gaps_addressed": [
+      "missing_company: Kustomer",
+      "missing_regulator: European Commission"
+     ],
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 0.7333333333333333,
+   "evidence_kfr_hop1_only": 0.3333333333333333,
+   "evidence_kfr_single": 0.3333333333333333,
+   "answer_full": "The CMA found that the anticipated acquisition by Facebook, Inc. of Kustomer, Inc. does not give rise to a realistic prospect of a substantial lessening of competition (SLC) in any market in the UK. Facebook and Kustomer are together referred to as the Parties, and for statements referring to the future, as the Merged Entity.",
+   "answer_hop_removed": "I don't know.",
+   "kfr_full": 0.2,
+   "kfr_hop_removed": 0.0
+  },
+  {
+   "qid": "Q42",
+   "type": "multi_hop",
+   "n_iterative": 8,
+   "n_rounds": 2,
+   "single": 0.3333333333333333,
+   "bigger_k": 0.6666666666666666,
+   "iterative": 0.6666666666666666,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "How much more did Microsoft agree to pay for Activision than for Nuance?",
+     "new_docs": [
+      "D01_CMA_NEWS_microsoft-activision-deal-could-harm-uk-",
+      "D01_CMA_NEWS_microsoft-activision-deal-prevented-to-p"
+     ],
+     "intent": "multi_hop",
+     "gaps": [
+      "missing_company: Nuance"
+     ]
+    },
+    {
+     "round": 2,
+     "query": "Nuance did agree pay nuance",
+     "new_docs": [
+      "D06_CMA_PDF_Microsoft_Nuance_Decision_Summary_",
+      "D06_EC_IP-21-7067",
+      "D06_EC_MEX-21-7083"
+     ],
+     "gaps_addressed": [
+      "missing_company: Nuance"
+     ],
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 0.6,
+   "evidence_kfr_hop1_only": 0.4,
+   "evidence_kfr_single": 0.4,
+   "answer_full": "I don't know.",
+   "answer_hop_removed": "I don't know.",
+   "kfr_full": 0.0,
+   "kfr_hop_removed": 0.0
+  },
+  {
+   "qid": "Q43",
+   "type": "multi_hop",
+   "n_iterative": 8,
+   "n_rounds": 2,
+   "single": 0.16666666666666666,
+   "bigger_k": 0.16666666666666666,
+   "iterative": 0.16666666666666666,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Which deals did the EC and the CMA treat differently?",
+     "new_docs": [
+      "D01_CMA_PDF_MS_A_Summary_of_Final_Decision",
+      "D02_CMA_NEWS_cma-clears-broadcom-s-deal-to-buy-vmware",
+      "D04_CMA_NEWS_adobe-figma-deal-could-harm-uk-digital-d",
+      "D04_CMA_PDF_Decision_to_refer",
+      "D05_CMA_PDF_Summary_of_phase_1_decision_"
+     ],
+     "intent": "temporal",
+     "gaps": [
+      "missing_regulator: European Commission"
+     ]
+    },
+    {
+     "round": 2,
+     "query": "Which deals did the EC and the CMA treat differently?",
+     "new_docs": [
+      "D06_EC_IP-21-7067",
+      "D08_EC_IP-22-652"
+     ],
+     "gaps_addressed": [
+      "missing_regulator: European Commission"
+     ],
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 0.6363636363636364,
+   "evidence_kfr_hop1_only": 0.45454545454545453,
+   "evidence_kfr_single": 0.45454545454545453,
+   "answer_full": "The UK CMA treated the Broadcom / VMware merger differently compared to the Adobe / Figma merger. The CMA concluded that the Broadcom / VMware deal could proceed without competition concerns, while the Adobe / Figma deal faced scrutiny due to competition issues.",
+   "answer_hop_removed": "The UK Competition and Markets Authority (CMA) treated different deals differently based on their jurisdictional considerations. Specifically, the CMA looked at the Broadcom / VMware case where they concluded that the deal could proceed without any competition concerns due to careful consideration of the evidence. However, the UK Competition and Markets Authority (CMA) also investigated the Microsoft / Activision Blizzard merger, but ultimately determined that there was no material change of circumstances or special reason for deciding differently under section 41(3) of the Enterprise Act 2002.",
+   "kfr_full": 0.2727272727272727,
+   "kfr_hop_removed": 0.45454545454545453
+  },
+  {
+   "qid": "Q44",
+   "type": "contradiction",
+   "n_iterative": 10,
+   "n_rounds": 1,
+   "single": 1.0,
+   "bigger_k": 1.0,
+   "iterative": 1.0,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Was the Broadcom/VMware deal worth $61 billion or $69 billion?",
+     "new_docs": [
+      "D02_CMA_CASE_broadcom-slash-vmware-merger-inquiry",
+      "D02_CMA_NEWS_cma-clears-broadcom-s-deal-to-buy-vmware",
+      "D02_CMA_PDF_Summary_of_final_report",
+      "D02_CMA_PDF_Summary_of_provisional_findings",
+      "D03_CMA_NEWS_cma-to-investigate-nvidia-s-takeover-of-"
+     ],
+     "intent": "contradiction",
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 1.0,
+   "evidence_kfr_hop1_only": 1.0,
+   "evidence_kfr_single": 1.0
+  },
+  {
+   "qid": "Q45",
+   "type": "contradiction",
+   "n_iterative": 10,
+   "n_rounds": 1,
+   "single": 0.4,
+   "bigger_k": 0.8,
+   "iterative": 0.4,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Did regulators approve or block Microsoft's purchase of Activision?",
+     "new_docs": [
+      "D01_CMA_CASE_microsoft-slash-activision-blizzard-merg",
+      "D01_CMA_NEWS_microsoft-activision-deal-could-harm-uk-",
+      "D01_CMA_NEWS_microsoft-activision-deal-could-lead-to-",
+      "D01_CMA_NEWS_microsoft-activision-deal-prevented-to-p",
+      "D01_CMA_NEWS_new-microsoft-activision-deal-addresses-",
+      "D01_CMA_PDF_MS_A_phase_1_decision_summary_Publicatio",
+      "D01_EC_IP-22-6578"
+     ],
+     "intent": "contradiction",
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 0.6666666666666666,
+   "evidence_kfr_hop1_only": 0.6666666666666666,
+   "evidence_kfr_single": 0.6666666666666666
+  },
+  {
+   "qid": "Q47",
+   "type": "contradiction",
+   "n_iterative": 10,
+   "n_rounds": 1,
+   "single": 0.6666666666666666,
+   "bigger_k": 0.6666666666666666,
+   "iterative": 0.6666666666666666,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Did the CMA fine Meta \u00a350.5 million or \u00a31.5 million?",
+     "new_docs": [
+      "D09_CMA_NEWS_cat-endorses-cma-assessment-that-meta-s-",
+      "D09_CMA_NEWS_cma-directs-facebook-to-sell-giphy",
+      "D09_CMA_NEWS_cma-orders-meta-to-sell-giphy",
+      "D09_CMA_PDF_Meta_Penalty_Decision_Non_confidential_S"
+     ],
+     "intent": "contradiction",
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 1.0,
+   "evidence_kfr_hop1_only": 1.0,
+   "evidence_kfr_single": 1.0
+  },
+  {
+   "qid": "Q48",
+   "type": "contradiction",
+   "n_iterative": 10,
+   "n_rounds": 1,
+   "single": 0.75,
+   "bigger_k": 1.0,
+   "iterative": 0.75,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Did the CMA find concerns about consoles in Microsoft/Activision?",
+     "new_docs": [
+      "D01_CMA_NEWS_cma-narrows-scope-of-concerns-in-microso",
+      "D01_CMA_NEWS_microsoft-activision-deal-could-harm-uk-",
+      "D01_CMA_NEWS_microsoft-activision-deal-could-lead-to-",
+      "D01_CMA_NEWS_microsoft-activision-deal-prevented-to-p",
+      "D01_CMA_NEWS_new-microsoft-activision-deal-addresses-",
+      "D01_CMA_PDF_Microsoft_Activision_Overview_document",
+      "D01_CMA_PDF_Microsoft_Activision_Summary_phase_1_dec"
+     ],
+     "intent": "contradiction",
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 0.625,
+   "evidence_kfr_hop1_only": 0.625,
+   "evidence_kfr_single": 0.625
+  },
+  {
+   "qid": "Q49",
+   "type": "contradiction",
+   "n_iterative": 10,
+   "n_rounds": 1,
+   "single": 1.0,
+   "bigger_k": 1.0,
+   "iterative": 1.0,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Was it Facebook or Meta that was ordered to sell Giphy?",
+     "new_docs": [
+      "D09_CMA_CASE_facebook-inc-giphy-inc-merger-inquiry",
+      "D09_CMA_NEWS_cat-endorses-cma-assessment-that-meta-s-",
+      "D09_CMA_NEWS_cma-directs-facebook-to-sell-giphy",
+      "D09_CMA_NEWS_cma-orders-meta-to-sell-giphy",
+      "D09_CMA_PDF_Facebook_GIPHY_Remittal_Summary_",
+      "D09_CMA_PDF_Facebook_GIPHY_Summary_of_Provisional_Fi",
+      "D09_CMA_PDF_Meta_GIPHY_case_closure_summary"
+     ],
+     "intent": "contradiction",
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 1.0,
+   "evidence_kfr_hop1_only": 1.0,
+   "evidence_kfr_single": 1.0
+  },
+  {
+   "qid": "Q50",
+   "type": "contradiction",
+   "n_iterative": 10,
+   "n_rounds": 1,
+   "single": 1.0,
+   "bigger_k": 1.0,
+   "iterative": 1.0,
+   "rounds": [
+    {
+     "round": 1,
+     "query": "Did the Commission approve Meta's purchase of Kustomer with or without conditions?",
+     "new_docs": [
+      "D08_EC_IP-22-652",
+      "D08_EC_MEX-22-670",
+      "D08_EC_MEX-23-5726"
+     ],
+     "intent": "contradiction",
+     "gaps": []
+    }
+   ],
+   "evidence_kfr_all_hops": 0.5714285714285714,
+   "evidence_kfr_hop1_only": 0.5714285714285714,
+   "evidence_kfr_single": 0.5714285714285714
+  }
+ ]
+}

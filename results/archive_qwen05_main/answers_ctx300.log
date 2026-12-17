@@ -1,0 +1,81 @@
+[1/14] Q01 exact         kfr=0.16666666666666666 cb_kfr=None verdict=SUPPORTED abst=False 21s
+[2/14] Q02 exact         kfr=0.25 cb_kfr=None verdict=SUPPORTED abst=False 13s
+[3/14] Q10 semantic      kfr=0.0 cb_kfr=None verdict=UNSUPPORTED abst=False 18s
+[4/14] Q11 semantic      kfr=0.2727272727272727 cb_kfr=None verdict=SUPPORTED abst=False 19s
+[5/14] Q19 temporal      kfr=1.0 cb_kfr=None verdict=UNSUPPORTED abst=False 17s
+[6/14] Q20 temporal      kfr=0.5 cb_kfr=None verdict=PARTIALLY_SUPPORTED abst=False 44s
+[7/14] Q28 relationship  kfr=0.25 cb_kfr=None verdict=CONTRADICTED abst=False 39s
+[8/14] Q29 relationship  kfr=0.2 cb_kfr=None verdict=SUPPORTED abst=False 7s
+[9/14] Q36 multi_hop     kfr=0.3 cb_kfr=None verdict=CONTRADICTED abst=False 34s
+[10/14] Q37 multi_hop     kfr=0.2222222222222222 cb_kfr=None verdict=UNSUPPORTED abst=False 15s
+[11/14] Q44 contradiction kfr=1.0 cb_kfr=None verdict=SUPPORTED abst=False 18s
+[12/14] Q45 contradiction kfr=0.25 cb_kfr=None verdict=UNSUPPORTED abst=False 31s
+[13/14] Q51 unanswerable  kfr=None cb_kfr=None verdict=CONTRADICTED abst=False 15s
+[14/14] Q52 unanswerable  kfr=None cb_kfr=None verdict=UNSUPPORTED abst=False 18s
+{
+ "tag": "ctx300",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "context_words": 300,
+ "n": 14,
+ "system": {
+  "key_fact_recall": 0.368,
+  "semantic_sim": 0.542,
+  "abstain_on_unanswerable": 0.0,
+  "false_abstain_on_answerable": 0.0,
+  "citation_precision": null,
+  "avg_prompt_tokens": 574.643,
+  "avg_total_s": 21.921,
+  "avg_generation_s": 13.041,
+  "avg_retrieval_s": 2.026,
+  "avg_verification_s": 4.949
+ },
+ "by_type": {
+  "exact": {
+   "kfr": 0.208,
+   "abstained": 0.0
+  },
+  "semantic": {
+   "kfr": 0.136,
+   "abstained": 0.0
+  },
+  "temporal": {
+   "kfr": 0.75,
+   "abstained": 0.0
+  },
+  "relationship": {
+   "kfr": 0.225,
+   "abstained": 0.0
+  },
+  "multi_hop": {
+   "kfr": 0.261,
+   "abstained": 0.0
+  },
+  "contradiction": {
+   "kfr": 0.625,
+   "abstained": 0.0
+  },
+  "unanswerable": {
+   "kfr": null,
+   "abstained": 0.0
+  }
+ },
+ "verifier_vs_quality": {
+  "SUPPORTED": {
+   "n": 5,
+   "mean_kfr": 0.378
+  },
+  "PARTIALLY_SUPPORTED": {
+   "n": 1,
+   "mean_kfr": 0.5
+  },
+  "UNSUPPORTED": {
+   "n": 4,
+   "mean_kfr": 0.368
+  },
+  "CONTRADICTED": {
+   "n": 2,
+   "mean_kfr": 0.275
+  }
+ }
+}
+saved D:\nlp\exam_project\results\answers_ctx300.json

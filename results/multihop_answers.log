@@ -1,0 +1,50 @@
+Q36 single=0.20 bigger_k(11)=0.40 iterative=0.40 rounds=3  gaps=[['bridge_entity: Activision Blizzard'], ['bridge_entity: Microsoft']]
+     key-fact recall full=0.40  later hops removed=0.30
+Q37 single=0.33 bigger_k(11)=0.67 iterative=0.67 rounds=3  gaps=[['bridge_entity: NVIDIA'], ['bridge_entity: Arm']]
+     key-fact recall full=0.22  later hops removed=0.11
+Q38 single=0.40 bigger_k(8)=0.40 iterative=0.60 rounds=2  gaps=[['missing_regulator: UK CMA']]
+     key-fact recall full=0.00  later hops removed=0.00
+Q39 single=0.25 bigger_k(11)=0.25 iterative=0.25 rounds=3  gaps=[['bridge_entity: Activision Blizzard'], ['bridge_entity: Microsoft']]
+     key-fact recall full=0.14  later hops removed=0.43
+Q40 single=0.50 bigger_k(8)=0.50 iterative=0.50 rounds=2  gaps=[['bridge_entity: Microsoft']]
+     key-fact recall full=0.27  later hops removed=0.18
+Q41 single=0.29 bigger_k(8)=0.29 iterative=0.57 rounds=2  gaps=[['missing_regulator: European Commission']]
+     key-fact recall full=0.20  later hops removed=0.20
+Q42 single=0.33 bigger_k(8)=0.67 iterative=0.67 rounds=2  gaps=[['missing_company: Nuance']]
+     key-fact recall full=0.60  later hops removed=0.60
+Q43 single=0.17 bigger_k(8)=0.17 iterative=0.17 rounds=2  gaps=[['missing_regulator: European Commission']]
+     key-fact recall full=0.27  later hops removed=0.55
+Q44 single=1.00 bigger_k(10)=1.00 iterative=1.00 rounds=1  gaps=[]
+Q45 single=0.40 bigger_k(10)=0.80 iterative=0.40 rounds=1  gaps=[]
+Q47 single=0.67 bigger_k(10)=0.67 iterative=0.67 rounds=1  gaps=[]
+Q48 single=0.75 bigger_k(5)=0.75 iterative=0.75 rounds=1  gaps=[]
+Q49 single=1.00 bigger_k(10)=1.00 iterative=1.00 rounds=1  gaps=[]
+Q50 single=1.00 bigger_k(10)=1.00 iterative=1.00 rounds=1  gaps=[]
+{
+ "multi_hop": {
+  "single": 0.309,
+  "bigger_k": 0.417,
+  "iterative": 0.478,
+  "n": 8,
+  "avg_passages_iterative": 9.1
+ },
+ "contradiction": {
+  "single": 0.803,
+  "bigger_k": 0.869,
+  "iterative": 0.803,
+  "n": 6,
+  "avg_passages_iterative": 9.2
+ },
+ "all": {
+  "single": 0.52,
+  "bigger_k": 0.611,
+  "iterative": 0.617,
+  "n": 14,
+  "avg_passages_iterative": 9.1
+ },
+ "hop_removal": {
+  "n": 8,
+  "kfr_full": 0.264,
+  "kfr_hop_removed": 0.296
+ }
+}

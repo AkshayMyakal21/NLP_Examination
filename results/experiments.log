@@ -1,0 +1,33 @@
+
+===== experiment: ablation
+full (rule router + reranker)       {'recall@5': 0.658, 'mrr': 0.733, 'latency_ms': 2089.5, 'router_accuracy': 0.816}
+no reranker                         {'recall@5': 0.595, 'mrr': 0.702, 'latency_ms': 30.4}
+no router (hybrid + reranker)       {'recall@5': 0.644, 'mrr': 0.776, 'latency_ms': 2204.0}
+BERT router instead of rules        {'recall@5': 0.674, 'mrr': 0.749, 'latency_ms': 2535.8, 'router_accuracy': 0.673}
+bm25 without stemming               {'recall@5': 0.474, 'mrr': 0.57, 'latency_ms': 1.5}
+bm25 with Porter stemming           {'recall@5': 0.494, 'mrr': 0.629, 'latency_ms': 2.0}
+
+===== experiment: index
+{'index': 'flat', 'ef_search': None, 'index_build_s': 0.004, 'recall@5': 0.512, 'mrr': 0.649, 'latency_ms': 27.0}
+{'index': 'hnsw', 'ef_search': 16, 'index_build_s': 0.058, 'recall@5': 0.507, 'mrr': 0.63, 'latency_ms': 27.8}
+{'index': 'hnsw', 'ef_search': 64, 'index_build_s': 0.039, 'recall@5': 0.512, 'mrr': 0.649, 'latency_ms': 28.1}
+{'index': 'hnsw', 'ef_search': 256, 'index_build_s': 0.037, 'recall@5': 0.512, 'mrr': 0.649, 'latency_ms': 28.7}
+{'ann_recall@10_vs_exact_ef16': 0.992, 'n_vectors': 1272, 'note': 'with ~1.3k vectors exact search is already fast; HNSW pays off for 100k+ vectors'}
+
+===== experiment: topk
+{'k': 1, 'recall@5': 0.206, 'mrr': 0.733, 'latency_ms': 2029.6, 'hit@k': 0.592, 'avg_context_tokens': 131}
+{'k': 3, 'recall@5': 0.498, 'mrr': 0.733, 'latency_ms': 2022.9, 'hit@k': 0.816, 'avg_context_tokens': 398}
+{'k': 5, 'recall@5': 0.658, 'mrr': 0.733, 'latency_ms': 2090.1, 'hit@k': 0.959, 'avg_context_tokens': 680}
+{'k': 10, 'recall@5': 0.708, 'mrr': 0.733, 'latency_ms': 2219.8, 'hit@k': 0.98, 'avg_context_tokens': 1367}
+
+===== experiment: chunk
+{'chunk_words': 60, 'n_chunks': 2759, 'avg_chunk_words': 59.7, 'build_s': 149.9, 'bm25_recall@5': 0.454, 'bm25_mrr': 0.614, 'bm25_latency_ms': 3.9, 'dense_recall@5': 0.55, 'dense_mrr': 0.632, 'dense_latency_ms': 29.6, 'hybrid_recall@5': 0.634, 'hybrid_mrr': 0.742, 'hybrid_latency_ms': 1597.6, 'adaptive_recall@5': 0.629, 'adaptive_mrr': 0.704, 'adaptive_latency_ms': 1309.3}
+{'chunk_words': 120, 'n_chunks': 1249, 'avg_chunk_words': 105.1, 'build_s': 107.8, 'bm25_recall@5': 0.474, 'bm25_mrr': 0.57, 'bm25_latency_ms': 1.7, 'dense_recall@5': 0.512, 'dense_mrr': 0.649, 'dense_latency_ms': 27.0, 'hybrid_recall@5': 0.644, 'hybrid_mrr': 0.776, 'hybrid_latency_ms': 2209.0, 'adaptive_recall@5': 0.658, 'adaptive_mrr': 0.733, 'adaptive_latency_ms': 2034.1}
+{'chunk_words': 200, 'n_chunks': 651, 'avg_chunk_words': 172.4, 'build_s': 87.3, 'bm25_recall@5': 0.474, 'bm25_mrr': 0.564, 'bm25_latency_ms': 1.1, 'dense_recall@5': 0.533, 'dense_mrr': 0.609, 'dense_latency_ms': 25.1, 'hybrid_recall@5': 0.643, 'hybrid_mrr': 0.746, 'hybrid_latency_ms': 3614.3, 'adaptive_recall@5': 0.622, 'adaptive_mrr': 0.709, 'adaptive_latency_ms': 3829.3}
+{'chunk_words': 300, 'n_chunks': 423, 'avg_chunk_words': 247.2, 'build_s': 68.8, 'bm25_recall@5': 0.459, 'bm25_mrr': 0.57, 'bm25_latency_ms': 0.6, 'dense_recall@5': 0.508, 'dense_mrr': 0.612, 'dense_latency_ms': 22.9, 'hybrid_recall@5': 0.635, 'hybrid_mrr': 0.728, 'hybrid_latency_ms': 4980.7, 'adaptive_recall@5': 0.635, 'adaptive_mrr': 0.692, 'adaptive_latency_ms': 4675.8}
+
+===== experiment: embedding
+{'model': 'sentence-transformers/all-MiniLM-L6-v2', 'dims': 384, 'build_s': 121.8, 'index_mb': 1.92, 'dense_recall@5': 0.512, 'dense_mrr': 0.649, 'dense_latency_ms': 32.1, 'hybrid_recall@5': 0.548, 'hybrid_mrr': 0.706, 'hybrid_latency_ms': 28.7}
+{'model': 'BAAI/bge-small-en-v1.5', 'dims': 384, 'build_s': 185.6, 'index_mb': 1.92, 'dense_recall@5': 0.636, 'dense_mrr': 0.797, 'dense_latency_ms': 51.1, 'hybrid_recall@5': 0.59, 'hybrid_mrr': 0.729, 'hybrid_latency_ms': 58.5}
+{'model': 'sentence-transformers/all-mpnet-base-v2', 'dims': 768, 'build_s': 562.1, 'index_mb': 3.84, 'dense_recall@5': 0.61, 'dense_mrr': 0.761, 'dense_latency_ms': 113.0, 'hybrid_recall@5': 0.565, 'hybrid_mrr': 0.754, 'hybrid_latency_ms': 112.9}
+saved D:\nlp\exam_project\results\experiments.json

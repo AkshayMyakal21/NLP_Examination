@@ -1,0 +1,54 @@
+T01 gold=SUPPORTED       pred=REFUTED         e=0.01 c=0.99  <-- error
+T02 gold=SUPPORTED       pred=SUPPORTED       e=0.99 c=0.00
+T03 gold=SUPPORTED       pred=REFUTED         e=0.80 c=0.99  <-- error
+T04 gold=SUPPORTED       pred=SUPPORTED       e=0.99 c=0.00
+T05 gold=SUPPORTED       pred=SUPPORTED       e=0.97 c=0.02
+T06 gold=SUPPORTED       pred=SUPPORTED       e=0.96 c=0.01
+T07 gold=SUPPORTED       pred=SUPPORTED       e=0.99 c=0.03
+T08 gold=SUPPORTED       pred=SUPPORTED       e=0.99 c=0.00
+T09 gold=SUPPORTED       pred=SUPPORTED       e=1.00 c=0.00
+T10 gold=SUPPORTED       pred=SUPPORTED       e=0.99 c=0.91
+T11 gold=REFUTED         pred=SUPPORTED       e=0.98 c=0.02  <-- error
+T12 gold=REFUTED         pred=REFUTED         e=0.00 c=1.00
+T13 gold=REFUTED         pred=NOT_ENOUGH_INFO e=0.00 c=0.01  <-- error
+T14 gold=REFUTED         pred=REFUTED         e=0.00 c=0.99
+T15 gold=REFUTED         pred=REFUTED         e=0.00 c=1.00
+T16 gold=REFUTED         pred=REFUTED         e=0.01 c=1.00
+T17 gold=REFUTED         pred=REFUTED         e=0.00 c=1.00
+T18 gold=REFUTED         pred=REFUTED         e=0.95 c=0.97
+T19 gold=REFUTED         pred=NOT_ENOUGH_INFO e=0.00 c=0.00  <-- error
+T20 gold=REFUTED         pred=REFUTED         e=0.00 c=1.00
+T21 gold=NOT_ENOUGH_INFO pred=NOT_ENOUGH_INFO e=0.00 c=0.97
+T22 gold=NOT_ENOUGH_INFO pred=REFUTED         e=0.01 c=0.86  <-- error
+T23 gold=NOT_ENOUGH_INFO pred=NOT_ENOUGH_INFO e=0.00 c=0.01
+T24 gold=NOT_ENOUGH_INFO pred=NOT_ENOUGH_INFO e=0.00 c=0.25
+T25 gold=NOT_ENOUGH_INFO pred=REFUTED         e=0.00 c=0.99  <-- error
+T26 gold=NOT_ENOUGH_INFO pred=NOT_ENOUGH_INFO e=0.00 c=0.00
+T27 gold=NOT_ENOUGH_INFO pred=NOT_ENOUGH_INFO e=0.00 c=0.00
+T28 gold=NOT_ENOUGH_INFO pred=NOT_ENOUGH_INFO e=0.00 c=0.01
+T29 gold=NOT_ENOUGH_INFO pred=NOT_ENOUGH_INFO e=0.00 c=0.00
+T30 gold=NOT_ENOUGH_INFO pred=NOT_ENOUGH_INFO e=0.04 c=0.02
+
+== lexical_only: acc=0.400 macroF1=0.279
+
+== nli_all_sentences: acc=0.567 macroF1=0.540
+
+== full_verifier: acc=0.767 macroF1=0.770
+                 precision    recall  f1-score   support
+
+      SUPPORTED       0.89      0.80      0.84        10
+        REFUTED       0.64      0.70      0.67        10
+NOT_ENOUGH_INFO       0.80      0.80      0.80        10
+
+       accuracy                           0.77        30
+      macro avg       0.78      0.77      0.77        30
+   weighted avg       0.78      0.77      0.77        30
+
+confusion (rows=gold, cols=pred): ['SUPPORTED', 'REFUTED', 'NOT_ENOUGH_INFO']
+[[8 2 0]
+ [1 7 2]
+ [0 2 8]]
+threshold 0.3: acc=0.767 macroF1=0.770
+threshold 0.5: acc=0.767 macroF1=0.770
+threshold 0.7: acc=0.767 macroF1=0.770
+threshold 0.9: acc=0.800 macroF1=0.800

@@ -1,0 +1,438 @@
+{
+ "summary": {
+  "tag": "ctx300",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "context_words": 300,
+  "n": 14,
+  "system": {
+   "key_fact_recall": 0.343,
+   "semantic_sim": 0.55,
+   "abstain_on_unanswerable": 1.0,
+   "false_abstain_on_answerable": 0.083,
+   "citation_precision": 0.667,
+   "avg_prompt_tokens": 570.214,
+   "avg_total_s": 27.321,
+   "avg_generation_s": 21.602,
+   "avg_retrieval_s": 1.912,
+   "avg_verification_s": 2.459
+  },
+  "by_type": {
+   "exact": {
+    "kfr": 0.5,
+    "abstained": 0.0
+   },
+   "semantic": {
+    "kfr": 0.1,
+    "abstained": 0.5
+   },
+   "temporal": {
+    "kfr": 0.75,
+    "abstained": 0.0
+   },
+   "relationship": {
+    "kfr": 0.3,
+    "abstained": 0.0
+   },
+   "multi_hop": {
+    "kfr": 0.202,
+    "abstained": 0.0
+   },
+   "contradiction": {
+    "kfr": 0.208,
+    "abstained": 0.0
+   },
+   "unanswerable": {
+    "kfr": null,
+    "abstained": 1.0
+   }
+  },
+  "verifier_vs_quality": {
+   "SUPPORTED": {
+    "n": 4,
+    "mean_kfr": 0.271
+   },
+   "PARTIALLY_SUPPORTED": {
+    "n": 2,
+    "mean_kfr": 0.4
+   },
+   "UNSUPPORTED": {
+    "n": 2,
+    "mean_kfr": 0.667
+   },
+   "CONTRADICTED": {
+    "n": 3,
+    "mean_kfr": 0.301
+   },
+   "ABSTAINED": {
+    "n": 1,
+    "mean_kfr": 0.0
+   }
+  }
+ },
+ "rows": [
+  {
+   "qid": "Q01",
+   "type": "exact",
+   "query": "What did the European Commission send to Broadcom in April 2023?",
+   "reference": "The European Commission sent Broadcom a Statement of Objections on 12 April 2023 about its proposed acquisition of VMware.",
+   "answer": "The European Commission sent Broadcom a Statement of Objections regarding its proposed acquisition of VMware. This action marks the beginning of an in-depth investigation into whether the acquisition could restrict competition in specific hardware markets related to VMware's virtualization software.",
+   "abstained": false,
+   "kfr": 0.5,
+   "citation_precision": null,
+   "verdict": "SUPPORTED",
+   "confidence": 0.994,
+   "uncertainty": "high",
+   "intent": "unanswerable",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 0,
+   "prompt_tokens": 579,
+   "timings": {
+    "retrieval_s": 1.18,
+    "conflicts_s": 0.84,
+    "generation_s": 33.01,
+    "verification_s": 1.71
+   },
+   "total_s": 36.7,
+   "semantic_sim": 0.893
+  },
+  {
+   "qid": "Q02",
+   "type": "exact",
+   "query": "What was the purchase price of USD 68.7 billion for?",
+   "reference": "It is the price Microsoft agreed (January 2022) to pay for Activision Blizzard.",
+   "answer": "The purchase price of USD 68.7 billion was for the acquisition of Activision by Microsoft.",
+   "abstained": false,
+   "kfr": 0.5,
+   "citation_precision": null,
+   "verdict": "SUPPORTED",
+   "confidence": 0.994,
+   "uncertainty": "high",
+   "intent": "unanswerable",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 3,
+   "prompt_tokens": 593,
+   "timings": {
+    "retrieval_s": 2.05,
+    "conflicts_s": 1.01,
+    "generation_s": 20.98,
+    "verification_s": 0.66
+   },
+   "total_s": 24.7,
+   "semantic_sim": 0.707
+  },
+  {
+   "qid": "Q10",
+   "type": "semantic",
+   "query": "Why was the British competition watchdog worried about the video game takeover?",
+   "reference": "The CMA concluded the deal would harm competition in cloud gaming (Microsoft already had 60-70% of cloud gaming) and blocked it on 26 April 2023; earlier console concerns were dropped in March 2023.",
+   "answer": "The British competition watchdog, the Competition and Markets Authority (CMA), was concerned about the video game takeover because it raised competition concerns regarding both console gaming and cloud gaming services in the UK. Specifically, the CMA found that the deal could lead to higher prices, fewer choices, or less innovation for UK gamers. [2]",
+   "abstained": false,
+   "kfr": 0.2,
+   "citation_precision": 1.0,
+   "verdict": "PARTIALLY_SUPPORTED",
+   "confidence": 0.609,
+   "uncertainty": "medium",
+   "intent": "semantic",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 2,
+   "prompt_tokens": 568,
+   "timings": {
+    "retrieval_s": 1.71,
+    "conflicts_s": 0.79,
+    "generation_s": 31.67,
+    "verification_s": 4.07
+   },
+   "total_s": 38.2,
+   "semantic_sim": 0.687
+  },
+  {
+   "qid": "Q11",
+   "type": "semantic",
+   "query": "Which deals fell apart because the buyer walked away during a review?",
+   "reference": "NVIDIA/Arm (abandoned 8 February 2022) and Adobe/Figma (abandoned 18 December 2023).",
+   "answer": "I don't know. There is no information provided about any deals falling apart due to buyers walking away during a review.",
+   "abstained": true,
+   "kfr": 0.0,
+   "citation_precision": null,
+   "verdict": "ABSTAINED",
+   "confidence": null,
+   "uncertainty": "low",
+   "intent": "relationship",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 0,
+   "prompt_tokens": 571,
+   "timings": {
+    "retrieval_s": 1.23,
+    "conflicts_s": 0.02,
+    "generation_s": 17.36,
+    "verification_s": 0.0
+   },
+   "total_s": 18.6,
+   "semantic_sim": 0.254
+  },
+  {
+   "qid": "Q19",
+   "type": "temporal",
+   "query": "When did the European Commission open its in-depth investigation into Microsoft/Activision?",
+   "reference": "On 8 November 2022.",
+   "answer": "The European Commission opened its in-depth investigation on November 8, 2022, regarding the proposed acquisition of Activision Blizzard by Microsoft.",
+   "abstained": false,
+   "kfr": 1.0,
+   "citation_precision": null,
+   "verdict": "UNSUPPORTED",
+   "confidence": 0.0,
+   "uncertainty": "low",
+   "intent": "temporal",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 0,
+   "prompt_tokens": 550,
+   "timings": {
+    "retrieval_s": 1.25,
+    "conflicts_s": 2.02,
+    "generation_s": 17.27,
+    "verification_s": 1.22
+   },
+   "total_s": 21.8,
+   "semantic_sim": 0.269
+  },
+  {
+   "qid": "Q20",
+   "type": "temporal",
+   "query": "What changed in the CMA's position on Microsoft/Activision between April and October 2023?",
+   "reference": "The CMA changed from blocking the deal to approving it. On 26 April 2023 it blocked Microsoft's original purchase of Activision. Microsoft then restructured the deal so that Activision's cloud streaming rights outside the EEA were sold to Ubisoft, and on 13 October 2023 the CMA approved the restructured deal: it accepted Microsoft's undertakings and granted consent for the acquisition.",
+   "answer": "In April 2023, the CMA concluded that the creation of the relevant merger situation involving Microsoft's acquisition of Activision could lead to a substantial lessening of competition in the UK cloud gaming market. In October 2023, after further consideration, the CMA decided to impose a final order prohibiting Microsoft from acquiring an interest in Activision unless it obtained prior written consent from the CMA. This change indicates that the CMA revised its stance based on new evidence or analysis since April.",
+   "abstained": false,
+   "kfr": 0.5,
+   "citation_precision": null,
+   "verdict": "CONTRADICTED",
+   "confidence": 0.339,
+   "uncertainty": "low",
+   "intent": "temporal",
+   "rounds": 1,
+   "genuine_conflicts": 2,
+   "explained_differences": 3,
+   "prompt_tokens": 682,
+   "timings": {
+    "retrieval_s": 1.65,
+    "conflicts_s": 2.67,
+    "generation_s": 40.55,
+    "verification_s": 6.52
+   },
+   "total_s": 51.4,
+   "semantic_sim": 0.808
+  },
+  {
+   "qid": "Q28",
+   "type": "relationship",
+   "query": "Which companies has Microsoft acquired or partnered with in this collection?",
+   "reference": "Activision Blizzard, Nuance, Inflection (hiring of former staff / assets) and OpenAI (partnership).",
+   "answer": "Microsoft has acquired or partnered with Sony and Nintendo in this collection.",
+   "abstained": false,
+   "kfr": 0.0,
+   "citation_precision": null,
+   "verdict": "SUPPORTED",
+   "confidence": 0.976,
+   "uncertainty": "high",
+   "intent": "relationship",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 2,
+   "prompt_tokens": 536,
+   "timings": {
+    "retrieval_s": 1.34,
+    "conflicts_s": 1.59,
+    "generation_s": 18.16,
+    "verification_s": 0.53
+   },
+   "total_s": 21.6,
+   "semantic_sim": 0.379
+  },
+  {
+   "qid": "Q29",
+   "type": "relationship",
+   "query": "Who acquired Mellanox?",
+   "reference": "NVIDIA (cleared by the European Commission in December 2019).",
+   "answer": "The European Commission approved the acquisition of Mellanox by NVIDIA. This was done under the EU Merger Regulation, where it cleared the deal after concluding that the proposed acquisition would raise no competition concerns due to the companies' complementary nature and inability to leverage their respective positions into neighboring markets.",
+   "abstained": false,
+   "kfr": 0.6,
+   "citation_precision": null,
+   "verdict": "PARTIALLY_SUPPORTED",
+   "confidence": 0.5,
+   "uncertainty": "medium",
+   "intent": "relationship",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 0,
+   "prompt_tokens": 596,
+   "timings": {
+    "retrieval_s": 2.06,
+    "conflicts_s": 0.0,
+    "generation_s": 34.92,
+    "verification_s": 5.92
+   },
+   "total_s": 42.9,
+   "semantic_sim": 0.572
+  },
+  {
+   "qid": "Q36",
+   "type": "multi_hop",
+   "query": "Which regulator blocked the takeover of the company that makes Call of Duty, and was that decision later changed?",
+   "reference": "The UK CMA (Call of Duty is made by Activision, which Microsoft wanted to buy) blocked Microsoft's takeover on 26 April 2023. Yes, the decision was later changed: after Microsoft restructured the deal so that Activision's cloud streaming rights outside the EEA were sold to Ubisoft, the CMA approved the restructured deal on 13 October 2023.",
+   "answer": "The UK Competition and Markets Authority (CMA) initially approved the acquisition but later withdrew its approval due to concerns over potential anticompetitive effects. The final decision was made after additional investigations and changes were made to the terms of the deal.",
+   "abstained": false,
+   "kfr": 0.18181818181818182,
+   "citation_precision": null,
+   "verdict": "CONTRADICTED",
+   "confidence": 0.001,
+   "uncertainty": "low",
+   "intent": "multi_hop",
+   "rounds": 3,
+   "genuine_conflicts": 0,
+   "explained_differences": 4,
+   "prompt_tokens": 518,
+   "timings": {
+    "retrieval_s": 4.36,
+    "conflicts_s": 1.82,
+    "generation_s": 24.46,
+    "verification_s": 10.56
+   },
+   "total_s": 41.2,
+   "semantic_sim": 0.627
+  },
+  {
+   "qid": "Q37",
+   "type": "multi_hop",
+   "query": "The company that bought Mellanox later tried to buy which chip designer, and what happened?",
+   "reference": "NVIDIA bought Mellanox (EC clearance 2019) and later tried to buy Arm, but abandoned the deal on 8 February 2022.",
+   "answer": "The company that bought Mellanox later tried to buy Arm, but it was unsuccessful. [2]",
+   "abstained": false,
+   "kfr": 0.2222222222222222,
+   "citation_precision": 0.0,
+   "verdict": "CONTRADICTED",
+   "confidence": 0.0,
+   "uncertainty": "low",
+   "intent": "multi_hop",
+   "rounds": 3,
+   "genuine_conflicts": 0,
+   "explained_differences": 4,
+   "prompt_tokens": 574,
+   "timings": {
+    "retrieval_s": 4.37,
+    "conflicts_s": 0.89,
+    "generation_s": 15.81,
+    "verification_s": 0.24
+   },
+   "total_s": 21.3,
+   "semantic_sim": 0.714
+  },
+  {
+   "qid": "Q44",
+   "type": "contradiction",
+   "query": "Was the Broadcom/VMware deal worth $61 billion or $69 billion?",
+   "reference": "Both figures are correct: $61 billion of equity plus $8 billion of assumed debt = $69 billion. This is a scope difference, not a contradiction.",
+   "answer": "The Broadcom/VMware deal was valued at $69 billion, as stated in Passage [1].",
+   "abstained": false,
+   "kfr": 0.3333333333333333,
+   "citation_precision": 1.0,
+   "verdict": "UNSUPPORTED",
+   "confidence": 0.002,
+   "uncertainty": "low",
+   "intent": "contradiction",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 0,
+   "prompt_tokens": 591,
+   "timings": {
+    "retrieval_s": 1.58,
+    "conflicts_s": 1.1,
+    "generation_s": 15.72,
+    "verification_s": 1.73
+   },
+   "total_s": 20.1,
+   "semantic_sim": 0.328
+  },
+  {
+   "qid": "Q45",
+   "type": "contradiction",
+   "query": "Did regulators approve or block Microsoft's purchase of Activision?",
+   "reference": "Both, for different regulators and dates: the CMA blocked it (26 April 2023) and later cleared a restructured deal (13 October 2023); the EC approved it with conditions (15 May 2023).",
+   "answer": "Regulators blocked Microsoft's purchase of Activision.",
+   "abstained": false,
+   "kfr": 0.08333333333333333,
+   "citation_precision": null,
+   "verdict": "SUPPORTED",
+   "confidence": 0.99,
+   "uncertainty": "low",
+   "intent": "contradiction",
+   "rounds": 1,
+   "genuine_conflicts": 1,
+   "explained_differences": 11,
+   "prompt_tokens": 527,
+   "timings": {
+    "retrieval_s": 1.12,
+    "conflicts_s": 4.89,
+    "generation_s": 11.46,
+    "verification_s": 1.27
+   },
+   "total_s": 18.7,
+   "semantic_sim": 0.362
+  },
+  {
+   "qid": "Q51",
+   "type": "unanswerable",
+   "query": "What did China's SAMR decide about Broadcom/VMware?",
+   "reference": "NOT IN CORPUS: the collection contains only EC and CMA documents.",
+   "answer": "I don't know.",
+   "abstained": true,
+   "kfr": null,
+   "citation_precision": null,
+   "verdict": "ABSTAINED",
+   "confidence": null,
+   "uncertainty": "low",
+   "intent": "unanswerable",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 2,
+   "prompt_tokens": 576,
+   "timings": {
+    "retrieval_s": 1.52,
+    "conflicts_s": 0.26,
+    "generation_s": 10.45,
+    "verification_s": 0.0
+   },
+   "total_s": 12.2,
+   "semantic_sim": 0.046
+  },
+  {
+   "qid": "Q52",
+   "type": "unanswerable",
+   "query": "What fine did the US FTC impose on Microsoft over Activision?",
+   "reference": "NOT IN CORPUS: no FTC documents are included.",
+   "answer": "I don't know.",
+   "abstained": true,
+   "kfr": null,
+   "citation_precision": null,
+   "verdict": "ABSTAINED",
+   "confidence": null,
+   "uncertainty": "low",
+   "intent": "unanswerable",
+   "rounds": 1,
+   "genuine_conflicts": 0,
+   "explained_differences": 1,
+   "prompt_tokens": 522,
+   "timings": {
+    "retrieval_s": 1.35,
+    "conflicts_s": 1.11,
+    "generation_s": 10.61,
+    "verification_s": 0.0
+   },
+   "total_s": 13.1,
+   "semantic_sim": 0.074
+  }
+ ]
+}
